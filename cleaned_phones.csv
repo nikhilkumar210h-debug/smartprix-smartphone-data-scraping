@@ -1,0 +1,611 @@
+,name,price(rupee),rating,Sim,processor,other_config,network,wifi,nfc,ir_blaster,clock_speed,ram_gb,storage_gb,battery_mah,charging_watt,screen_size_inches,resolution_width,resolution_height,refresh_rate_hz,rear_camera_mp,front_camera_mp,rear_camera_count,sim_type,volte,esim
+0,Motorola Moto G77 5G,29990,4.65,"Dual Sim, VoLTE","Dimensity 6400, Octa Core",Memory Card (Hybrid),5G,Yes,Yes,No,2.5,8,128,5200,30,6.78,1272,2772,120,108,32,2,Dual Sim,Yes,No
+1,Moto G96 5G,18796,4.6,"Dual Sim, VoLTE","Snapdragon 7s Gen2, Octa Core",Memory Card Not Supported,5G,Yes,No,No,2.4,8,128,5500,33,6.67,1080,2400,144,50,32,2,Dual Sim,Yes,No
+2,Xiaomi Redmi Turbo 5,39999,4.45,"Dual Sim, VoLTE","Dimensity 8500 Ultra, Octa Core",Android v16,5G,Yes,Yes,Yes,3.4,12,256,7540,100,6.59,1268,2756,120,50,20,2,Dual Sim,Yes,No
+3,Motorola Edge 70 Fusion,26939,4.4,"Dual Sim, VoLTE, Vo","Snapdragon 7s Gen4, Octa Core",Android v16,5G,Yes,Yes,No,2.7,8,128,7000,68,6.78,1272,2772,144,50,32,3,Dual Sim,Yes,No
+4,OnePlus Nord CE 6 Lite,22999,4.3,"Dual Sim, VoLTE","Dimensity 7400 Apex, Octa Core","Memory Card (Hybrid), upto 2 TB",5G,Yes,No,Yes,2.6,6,128,7000,45,6.72,1080,2400,144,50,8,2,Dual Sim,Yes,No
+5,OnePlus Nord 5 5G,33999,4.75,"Dual Sim, VoLTE","Snapdragon 8s Gen3, Octa Core",Android v15,5G,Yes,Yes,Yes,3.0,8,256,6800,80,6.83,1272,2800,144,50,50,2,Dual Sim,Yes,No
+6,Vivo T5 Pro,31399,4.0,"Dual Sim, VoLTE, Vo","Snapdragon 7s Gen4, Octa Core",Memory Card Not Supported,5G,Yes,No,Yes,2.7,8,128,9020,90,6.83,1260,2800,144,50,32,2,Dual Sim,Yes,No
+7,Vivo V70 FE,37999,4.4,"Dual Sim, VoLTE","Dimensity 7360 Turbo, Octa Core",Memory Card Not Supported,5G,Yes,Yes,Yes,2.5,8,128,7000,90,6.83,1260,2800,120,200,50,2,Dual Sim,Yes,No
+8,OnePlus Nord 6,42999,4.6,"Dual Sim, VoLTE","Snapdragon 8s Gen4, Octa Core",Memory Card Not Supported,5G,Yes,Yes,Yes,3.2,8,256,9000,80,6.78,1272,2772,165,50,32,2,Dual Sim,Yes,No
+9,Vivo Y37c,7999,4.25,"Dual Sim, VoLTE","Unisoc T7225, Octa Core","Memory Card Supported, upto 1 TB",5G,Yes,No,No,1.8,6,128,5500,15,6.56,720,1612,90,13,5,2,Dual Sim,Yes,No
+10,Poco X7 Pro 5G,23999,4.15,"Dual Sim, VoLTE","Dimensity 8400 Ultra, Octa Core",Android v15,5G,Yes,Yes,Yes,3.25,8,256,6550,90,6.67,1220,2712,120,50,20,2,Dual Sim,Yes,No
+11,OnePlus N6,19999,4.45,"Dual Sim, VoLTE",Octa Core,Android v16,5G,Yes,Yes,No,1.8,4,128,7000,45,6.72,1080,2400,60,50,16,2,Dual Sim,Yes,No
+12,Vivo V80 5G,47999,4.65,"Dual Sim, VoLTE",Octa Core,Memory Card Not Supported,5G,Yes,Yes,Yes,1.8,8,256,7000,100,6.67,1260,2750,144,50,50,3,Dual Sim,Yes,No
+13,Samsung Galaxy F70e 5G,14980,4.45,"Dual Sim, VoLTE","Dimensity 6300, Octa Core","Memory Card (Hybrid), upto 2 TB",5G,Yes,No,No,2.4,6,128,6000,25,6.7,720,1600,120,50,8,2,Dual Sim,Yes,No
+14,Vivo T5 Ultra,39990,4.3,"Dual Sim, VoLTE",Octa Core,Android v16,5G,Yes,No,No,1.8,8,256,6200,100,6.78,1460,3200,120,50,50,3,Dual Sim,Yes,No
+15,Vivo T4x 5G,19249,4.1,"Dual Sim, VoLTE","Dimensity 7300, Octa Core",Memory Card Not Supported,5G,Yes,No,Yes,2.5,8,128,6500,44,6.72,1080,2408,120,50,8,2,Dual Sim,Yes,No
+16,iQOO Z11 Turbo,31990,4.05,"Dual Sim, VoLTE","Snapdragon 8 Gen5, Octa Core",Android v16,5G,Yes,Yes,Yes,3.8,12,256,7600,100,6.59,1260,2750,144,200,32,2,Dual Sim,Yes,No
+17,Samsung Galaxy A27 5G,30999,4.35,"Dual Sim, VoLTE, eSIM","Snapdragon 6 Gen3, Octa Core","Memory Card (Hybrid), upto 1 TB",5G,Yes,Yes,No,2.4,6,128,5000,25,6.7,1080,2340,120,50,12,3,Dual Sim,Yes,Yes
+18,Motorola Edge 70 Pro Plus 5G,47999,4.15,"Dual Sim, VoLTE, Vo","Dimensity 8500 Extreme, Octa Core",Android v16,5G,Yes,Yes,No,3.4,12,256,6500,90,6.78,1272,2772,144,50,50,3,Dual Sim,Yes,No
+19,Motorola Moto G45 5G,10997,4.05,"Dual Sim, VoLTE","Snapdragon 6s Gen3, Octa Core","Memory Card (Hybrid), upto 1 TB",5G,Yes,No,No,2.3,4,128,5000,20,6.5,720,1600,120,50,16,2,Dual Sim,Yes,No
+20,Tecno Camon 40 Pro 5G,25990,4.35,"Dual Sim, VoLTE","Dimensity 7300, Octa Core",Android v15,5G,Yes,Yes,Yes,2.5,8,256,5200,45,6.78,1080,2436,144,50,50,2,Dual Sim,Yes,No
+21,Samsung Galaxy S26 Ultra 5G,119999,4.45,"Dual Sim, VoLTE, Vo, eSIM","Snapdragon 8 Elite Gen 5 for Galaxy, Octa Core",Memory Card Not Supported,5G,Yes,Yes,No,4.74,12,256,5000,60,6.9,1440,3120,120,200,12,4,Dual Sim,Yes,Yes
+22,Motorola Edge 60 Stylus,20560,4.7,"Dual Sim, VoLTE, Vo, eSIM","Snapdragon 7s Gen2, Octa Core","Memory Card Supported, upto 1 TB",5G,Yes,Yes,No,2.4,8,256,5000,68,6.7,1220,2712,120,50,32,2,Dual Sim,Yes,Yes
+23,Motorola Edge 60 Fusion,24999,4.7,"Dual Sim, VoLTE, Vo","Dimensity 7400, Octa Core","Memory Card (Hybrid), upto 1 TB",5G,Yes,No,No,2.5,8,256,5500,68,6.7,1220,2712,120,50,32,2,Dual Sim,Yes,No
+24,Motorola Moto G64 5G,16889,4.1,"Dual Sim, VoLTE, Vo","Dimensity 7025, Octa Core","Memory Card (Hybrid), upto 1 TB",5G,Yes,No,No,2.5,12,256,6000,33,6.5,1080,2400,120,50,16,2,Dual Sim,Yes,No
+25,OPPO Reno 16 5G,48999,4.75,"Dual Sim, VoLTE","Dimensity 8500, Octa Core",Memory Card Not Supported,5G,Yes,Yes,Yes,3.4,12,256,6700,80,6.32,1216,2640,120,200,50,3,Dual Sim,Yes,No
+26,CMF Phone 3 Pro,24990,4.05,"Dual Sim, VoLTE","Snapdragon 7s Gen 4 SoC, Octa Core",Memory Card (Hybrid),5G,Yes,No,No,1.8,8,128,5500,45,6.81,1080,2392,120,50,16,3,Dual Sim,Yes,No
+27,Samsung Galaxy A18 5G,20999,4.2,"Dual Sim, VoLTE",Octa Core,"Memory Card (Hybrid), upto 2 TB",5G,Yes,Yes,No,1.8,6,128,6000,25,6.74,1080,2340,90,50,16,3,Dual Sim,Yes,No
+28,Samsung Galaxy F05,6499,4.0,"Dual Sim, VoLTE","Helio G85, Octa Core","Memory Card Supported, upto 1 TB",4G,Yes,No,No,2.0,4,64,5000,25,6.74,720,1600,60,50,8,2,Dual Sim,Yes,No
+29,OnePlus 15,72999,4.5,"Dual Sim, VoLTE, Vo, eSIM","Snapdragon 8 Elite Gen 5, Octa Core",Memory Card Not Supported,5G,Yes,Yes,Yes,4.6,12,256,7300,120,6.78,1272,2772,165,50,32,3,Dual Sim,Yes,Yes
+30,OnePlus Turbo 6X Pro,29990,4.25,"Dual Sim, VoLTE","Dimensity 7400 Super, Octa Core",Memory Card Not Supported,5G,Yes,Yes,Yes,2.6,8,128,8000,80,6.78,1272,2772,144,50,16,2,Dual Sim,Yes,No
+31,OPPO K15,23999,4.65,"Dual Sim, VoLTE",Octa Core,Android v16,5G,Yes,No,Yes,1.8,8,128,7500,100,6.67,1080,2400,120,50,32,2,Dual Sim,Yes,No
+32,OPPO K14,18880,4.3,"Dual Sim, VoLTE","Dimensity 6300, Octa Core",Memory Card (Hybrid),5G,Yes,Yes,Yes,2.4,6,128,7000,45,6.75,720,1570,120,50,8,2,Dual Sim,Yes,No
+33,Samsung Galaxy S25 5G,63899,4.35,"Dual Sim, VoLTE, Vo, eSIM","Snapdragon 8Elite, Octa Core",Android v15,5G,Yes,Yes,No,4.47,12,256,4000,25,6.2,1080,2340,120,50,12,3,Dual Sim,Yes,Yes
+34,Motorola Edge 70 5G,28599,4.3,"Dual Sim, VoLTE, Vo","Snapdragon 7 Gen4, Octa Core",Android v16,5G,Yes,Yes,No,2.8,8,256,5000,68,6.7,1220,2712,120,50,50,2,Dual Sim,Yes,No
+35,OnePlus Nord CE 6 5G,34998,4.5,"Dual Sim, VoLTE","Snapdragon 7s Gen4, Octa Core",Android v16,5G,Yes,No,Yes,2.7,8,256,8000,80,6.78,1272,2772,144,50,32,2,Dual Sim,Yes,No
+36,Realme P2 Pro 5G,17999,4.25,"Dual Sim, VoLTE","Snapdragon 7s Gen 2, Octa Core",Android v14,5G,Yes,No,No,2.4,8,128,5200,80,6.7,1080,2412,120,50,32,2,Dual Sim,Yes,No
+37,OnePlus 16,89990,4.2,"Dual Sim, VoLTE, Vo","Snapdragon 8 Elite Gen 6 Pro, Octa Core",Memory Card Not Supported,5G,Yes,Yes,Yes,1.8,12,256,9000,150,6.78,1440,3216,240,200,50,3,Dual Sim,Yes,No
+38,Vivo T6 Pro,32999,4.7,"Dual Sim, VoLTE, Vo",Octa Core,Memory Card Not Supported,5G,Yes,No,Yes,1.8,8,256,9500,100,6.83,1260,2800,144,50,50,2,Dual Sim,Yes,No
+39,Samsung Galaxy M56 5G,23499,4.5,"Dual Sim, VoLTE","Exynos 1480, Octa Core",Android v15,5G,Yes,No,No,2.7,8,128,5000,45,6.74,1080,2340,120,50,12,3,Dual Sim,Yes,No
+40,Xiaomi Redmi Turbo 5 Max,44999,4.75,"Dual Sim, VoLTE","Dimensity 9500s, Octa Core",Android v16,5G,Yes,Yes,Yes,3.73,12,256,9000,100,6.83,1280,2772,120,50,20,2,Dual Sim,Yes,No
+41,Vivo T5 Lite 5G,17999,4.55,"Dual Sim, VoLTE","Dimensity 6400, Octa Core","Memory Card Supported, upto 2 TB",5G,Yes,No,No,1.8,6,128,7000,25,6.77,720,1600,120,50,8,2,Dual Sim,Yes,No
+42,Vivo T6x 5G,20999,4.05,"Dual Sim, VoLTE","Dimensity 7450, Octa Core",Android v17,5G,Yes,No,Yes,1.8,6,128,7500,67,6.78,1080,2344,144,50,50,2,Dual Sim,Yes,No
+43,Motorola Edge 70 Pro,37945,4.2,"Dual Sim, VoLTE, Vo","Dimensity 8500 Extreme, Octa Core",Android v16,5G,Yes,Yes,No,3.4,8,256,6500,90,6.8,1272,2772,144,50,50,2,Dual Sim,Yes,No
+44,Moto G57 Power,17950,4.3,"Dual Sim, eSIM","Snapdragon 6s Gen4, Octa Core",Android v16,5G,Yes,No,No,2.4,8,128,7000,33,6.72,1080,2400,120,50,8,2,Dual Sim,No,Yes
+45,Samsung Galaxy M37 5G,17990,4.4,"Dual Sim, VoLTE",Octa Core,"Memory Card (Hybrid), upto 1 TB",5G,Yes,Yes,No,1.8,8,128,5000,45,6.67,1080,2400,120,50,16,3,Dual Sim,Yes,No
+46,Infinix Note 60 Ultra,31990,4.65,"Dual Sim, VoLTE, eSIM","Dimensity 8400 Ultimate, Octa Core","Memory Card Supported, upto 1 TB",5G,Yes,Yes,Yes,3.25,12,256,7000,100,6.78,1208,2644,144,200,32,3,Dual Sim,Yes,Yes
+47,Realme Neo 8,29990,4.35,"Dual Sim, VoLTE, Vo","Snapdragon 8 Gen5, Octa Core",Android v16,5G,Yes,Yes,Yes,3.8,12,256,8000,80,6.78,1272,2772,165,50,16,3,Dual Sim,Yes,No
+48,Xiaomi Redmi Note 15 5G Special Edition,21185,4.3,"Dual Sim, VoLTE","Snapdragon 6 Gen3, Octa Core","Memory Card (Hybrid), upto 1 TB",5G,Yes,No,Yes,2.4,6,128,5800,45,6.77,2392,1080,120,50,20,2,Dual Sim,Yes,No
+49,Motorola Moto G35 5G,12499,4.1,"Dual Sim, VoLTE, Vo","Unisoc T760, Octa Core","Memory Card (Hybrid), upto 1 TB",5G,Yes,No,No,2.2,4,128,5000,18,6.72,1080,2400,120,50,16,2,Dual Sim,Yes,No
+50,Vivo X300 Ultra,159999,4.5,"Dual Sim, VoLTE","Snapdragon 8 Elite Gen 5, Octa Core",Memory Card Not Supported,5G,Yes,Yes,Yes,4.6,16,512,6600,100,6.82,1440,3168,144,200,50,3,Dual Sim,Yes,No
+51,Xiaomi Redmi Note 14 SE 5G,16999,4.6,"Dual Sim, VoLTE","Dimensity 7025 Ultra, Octa Core","Memory Card (Hybrid), upto 1 TB",5G,Yes,No,Yes,2.5,6,128,5110,45,6.67,1080,2400,120,50,20,3,Dual Sim,Yes,No
+52,Samsung Galaxy F56 5G,23670,4.35,"Dual Sim, VoLTE","Exynos 1480, Octa Core",Memory Card Not Supported,5G,Yes,No,No,2.7,8,128,5000,45,6.74,1080,2340,120,50,12,3,Dual Sim,Yes,No
+53,Honor WIN RT,34999,4.5,"Dual Sim, VoLTE","Snapdragon 8 Elite, Octa Core",Android v16,5G,Yes,Yes,Yes,4.32,12,256,10000,100,6.83,1272,2800,185,50,50,2,Dual Sim,Yes,No
+54,iQOO Z11x,22999,4.6,"Dual Sim, VoLTE","Dimensity 7400 Turbo, Octa Core",Android v16,5G,Yes,No,Yes,2.6,6,128,7200,44,6.76,1080,2344,120,50,32,2,Dual Sim,Yes,No
+55,Realme P5 5G,19990,4.6,"Dual Sim, VoLTE",Octa Core,Android v16,5G,Yes,No,Yes,1.8,6,128,7500,100,6.77,1080,2392,144,50,16,2,Dual Sim,Yes,No
+56,OPPO K13,22999,4.15,"Dual Sim, VoLTE","Snapdragon 6 Gen4, Octa Core",Android v15,5G,Yes,No,Yes,2.3,8,128,7000,80,6.67,1080,2400,120,50,16,2,Dual Sim,Yes,No
+57,OnePlus Nord 6 5G,47998,4.25,"Dual Sim, VoLTE","Snapdragon 8s Gen4, Octa Core",Memory Card Not Supported,5G,Yes,Yes,Yes,3.2,12,256,9000,80,6.78,1272,2772,165,50,32,2,Dual Sim,Yes,No
+58,Tecno Pova 8 Pro 5G,22999,4.1,"Dual Sim, VoLTE","Dimensity 7400 Ultimate, Octa Core",Android v16,5G,Yes,Yes,Yes,1.8,8,128,7000,45,6.78,1224,2720,144,50,16,2,Dual Sim,Yes,No
+59,OnePlus 15R 5G,54999,4.35,"Dual Sim, VoLTE, Vo","Snapdragon 8 Gen5, Octa Core",Memory Card Not Supported,5G,Yes,Yes,Yes,3.84,12,256,7400,80,6.83,1272,2800,165,50,32,2,Dual Sim,Yes,No
+60,Vivo T5 5G,25990,4.2,"Dual Sim, VoLTE","Snapdragon 7s Gen4, Octa Core",Android v16,5G,Yes,No,No,1.8,8,128,7500,100,6.67,1080,2400,120,50,32,3,Dual Sim,Yes,No
+61,RedMagic 11 Pro Plus,69990,4.3,Dual Sim,"Snapdragon 8 Elite Gen 5, Octa Core",Android v16,5G,Yes,Yes,Yes,4.6,12,256,7500,120,6.85,1216,2688,144,50,16,3,Dual Sim,No,No
+62,Motorola Moto G85 5G,17999,4.6,"Dual Sim, VoLTE","Snapdragon 6s Gen3, Octa Core","Memory Card (Hybrid), upto 1 TB",5G,Yes,No,No,2.3,12,256,5000,33,6.67,1080,2400,120,50,32,2,Dual Sim,Yes,No
+63,OPPO Reno 16 Pro 5G,62990,4.05,"Dual Sim, VoLTE","Dimensity 9500s, Octa Core",Memory Card Not Supported,5G,Yes,Yes,Yes,3.73,12,256,7000,80,6.78,1272,2772,120,200,50,3,Dual Sim,Yes,No
+64,Motorola Moto G86 Power 5G,19999,4.5,"Dual Sim, VoLTE","Dimensity 7400, Octa Core","Memory Card (Hybrid), upto 1 TB",5G,Yes,No,No,2.6,8,128,6720,33,6.7,1220,2712,120,50,32,2,Dual Sim,Yes,No
+65,Poco X7 Pro,25999,4.55,"Dual Sim, VoLTE","Dimensity 8400 Ultra, Octa Core",Android v15,5G,Yes,Yes,Yes,3.25,12,256,6550,90,6.67,1220,2712,120,50,20,2,Dual Sim,Yes,No
+66,Realme P1 5G,13999,4.4,"Dual Sim, VoLTE","Dimensity 7050, Octa Core","Memory Card (Hybrid), upto 2 TB",5G,Yes,No,No,2.6,6,128,5000,45,6.67,1080,2400,120,50,16,2,Dual Sim,Yes,No
+67,Nothing Phone 3 5G,79999,4.35,"Dual Sim, VoLTE, eSIM","Snapdragon 8s Gen4, Octa Core",Android v15,5G,Yes,Yes,No,3.2,12,256,5500,65,6.67,1260,2800,120,50,50,3,Dual Sim,Yes,Yes
+68,Realme Narzo 90,19999,4.35,"Dual Sim, VoLTE","Dimensity 6400 Max, Octa Core",Memory Card (Hybrid),5G,Yes,No,No,1.8,8,128,7000,60,6.57,1080,2372,120,50,50,2,Dual Sim,Yes,No
+69,SAMSUNG Galaxy S26 5G,74999,4.0,"Dual Sim, VoLTE, Vo, eSIM","Exynos 2600, Deca Core",Android v16,5G,Yes,Yes,No,3.8,12,256,4300,25,6.3,1080,2340,120,50,12,3,Dual Sim,Yes,Yes
+70,Realme P4x 5G,18939,4.55,"Dual Sim, VoLTE","Dimensity 7400 Ultra, Octa Core",Android v15,5G,Yes,No,No,2.6,8,128,7000,45,6.72,1080,2400,144,50,8,2,Dual Sim,Yes,No
+71,Google Pixel 10A,48290,4.4,"Dual Sim, VoLTE, eSIM","Tensor G4, Octa Core",Memory Card Not Supported,5G,Yes,Yes,No,3.1,8,256,5100,30,6.3,1080,2424,120,48,13,2,Dual Sim,Yes,Yes
+72,Samsung Galaxy A57 5G,47980,4.5,"Dual Sim, VoLTE, eSIM","Exynos 1680, Octa Core",Memory Card Not Supported,5G,Yes,Yes,No,2.9,8,256,5000,45,6.7,1080,2340,120,50,12,3,Dual Sim,Yes,Yes
+73,Vivo T5x 5G,24799,4.25,"Dual Sim, VoLTE","Dimensity 7400 Turbo, Octa Core",Android v16,5G,Yes,No,Yes,2.6,8,128,7200,44,6.76,1080,2344,120,50,32,2,Dual Sim,Yes,No
+74,OnePlus 13R 5G,42999,4.0,"Dual Sim, VoLTE","Snapdragon 8 Gen3, Octa Core",Memory Card Not Supported,5G,Yes,Yes,Yes,3.3,12,256,6000,80,6.78,1264,2780,120,50,16,3,Dual Sim,Yes,No
+75,Samaung Galaxy F70e,13069,4.7,"Dual Sim, VoLTE","Dimensity 6300, Octa Core","Memory Card (Hybrid), upto 2 TB",5G,Yes,No,No,2.4,4,128,6000,25,6.7,720,1600,120,50,8,2,Dual Sim,Yes,No
+76,OnePlus Turbo 6,29999,4.55,"Dual Sim, VoLTE","Snapdragon 8s Gen4, Octa Core",Memory Card Not Supported,5G,Yes,Yes,Yes,3.2,12,256,9000,80,6.78,1272,2772,165,50,16,2,Dual Sim,Yes,No
+77,OnePlus 15 5G,79999,4.4,"Dual Sim, VoLTE, Vo, eSIM","Snapdragon 8 Elite Gen 5, Octa Core",Memory Card Not Supported,5G,Yes,Yes,Yes,4.6,16,512,7300,120,6.78,1272,2772,165,50,32,3,Dual Sim,Yes,Yes
+78,Google Pixel 9A,42999,4.4,"Dual Sim, VoLTE, eSIM","Tensor G4, Octa Core",Memory Card Not Supported,5G,Yes,Yes,No,3.1,8,256,5100,23,6.3,1080,2424,120,48,13,2,Dual Sim,Yes,Yes
+79,Samsung Galaxy S26 FE,65990,4.55,"Dual Sim, VoLTE, Vo","Exynos 2500, Deca Core",Memory Card Not Supported,5G,Yes,Yes,No,1.8,8,128,5100,55,6.73,1080,2340,120,50,16,3,Dual Sim,Yes,No
+80,Vivo Y500 5G,17990,4.1,"Dual Sim, VoLTE","Dimensity 7300, Octa Core","Memory Card (Hybrid), upto 2 TB",5G,Yes,Yes,No,2.5,8,128,8200,90,6.77,1080,2392,120,50,8,2,Dual Sim,Yes,No
+81,Xiaomi Redmi Turbo 4 Pro,34990,4.2,"Dual Sim, VoLTE","Snapdragon 8s Gen4, Octa Core",Android v15,5G,Yes,Yes,Yes,3.2,12,256,7550,90,6.83,1280,2772,120,50,20,2,Dual Sim,Yes,No
+82,Samsung Galaxy S24 FE 5G,39999,4.0,"Dual Sim, VoLTE, Vo, eSIM","Exynos 2400e, Deca Core",Memory Card Not Supported,5G,Yes,Yes,No,3.11,8,128,4700,25,6.7,1080,2340,120,50,10,3,Dual Sim,Yes,Yes
+83,Xiaomi Redmi Note 16,18990,4.4,"Dual Sim, VoLTE","Dimensity 6300, Octa Core","Memory Card Supported, upto 1 TB",4G,Yes,No,Yes,2.4,8,128,10000,100,6.82,1080,2480,120,200,32,3,Dual Sim,Yes,No
+84,Vivo Y51 Pro,27999,4.2,"Dual Sim, VoLTE","Dimensity 7360 Turbo, Octa Core",Memory Card Not Supported,5G,Yes,No,Yes,2.5,8,128,7200,44,6.75,720,1570,120,50,8,2,Dual Sim,Yes,No
+85,iQOO Z10 Turbo Pro,23990,4.5,"Dual Sim, VoLTE","Snapdragon 8s Gen4, Octa Core",Android v15,5G,Yes,Yes,Yes,3.2,12,256,7000,120,6.78,1260,2800,120,50,16,2,Dual Sim,Yes,No
+86,Vivo S60,61990,4.4,"Dual Sim, VoLTE","Snapdragon 8s Gen3, Octa Core",Android v16,5G,Yes,Yes,Yes,3.0,12,256,7200,90,6.59,1260,2750,144,50,50,3,Dual Sim,Yes,No
+87,Xiaomi Redmi Turbo 4,23990,4.75,"Dual Sim, VoLTE","Dimensity 8400 Ultra, Octa Core",Android v15,5G,Yes,Yes,Yes,3.25,12,256,6550,90,6.67,1220,2712,120,50,20,2,Dual Sim,Yes,No
+88,Oppo Reno 15c,37999,4.1,Dual Sim,"Snapdragon 6 Gen1, Octa Core",Android v16,5G,Yes,No,Yes,2.2,8,256,7000,80,6.57,1080,2372,120,50,50,3,Dual Sim,No,No
+89,Poco X7 5G,19999,4.2,"Dual Sim, VoLTE, Vo","Dimensity 7300 Ultra, Octa Core",Android v14,5G,Yes,Yes,Yes,2.5,8,256,5500,45,6.67,1220,2712,120,50,20,3,Dual Sim,Yes,No
+90,Poco M7 Pro 5G,16999,4.45,"Dual Sim, VoLTE","Dimensity 7025 Ultra, Octa Core","Memory Card (Hybrid), upto 1 TB",5G,Yes,No,Yes,2.5,8,256,5110,45,6.67,1080,2400,120,50,20,2,Dual Sim,Yes,No
+91,Honor Magic 8 Pro Air,49990,4.25,Dual Sim,"Dimensity 9500, Octa Core",Android v16,5G,Yes,Yes,No,4.21,12,256,5500,80,6.31,1216,2640,120,64,50,3,Dual Sim,No,No
+92,Xiaomi Redmi Note 14 Pro 5G,23999,4.05,"Dual Sim, VoLTE","Dimensity 7300 Ultra, Octa Core",Android v14,5G,Yes,No,Yes,2.5,8,128,5500,45,6.67,1220,2712,120,50,20,3,Dual Sim,Yes,No
+93,OnePlus 13s 5G,54999,4.25,"Dual Sim, VoLTE, Vo","Snapdragon 8 Elite, Octa Core",Memory Card Not Supported,5G,Yes,Yes,Yes,4.32,12,256,5850,80,6.32,1216,2640,120,50,32,2,Dual Sim,Yes,No
+94,Infinix Hot 50 5G,10999,4.2,"Dual Sim, VoLTE","Dimensity 6300, Octa Core","Memory Card (Hybrid), upto 1 TB",5G,Yes,No,No,2.4,8,128,5000,18,6.7,720,1600,120,48,8,2,Dual Sim,Yes,No
+95,Vivo Y03,6990,4.0,"Dual Sim, VoLTE","Helio G85, Octa Core","Memory Card Supported, upto 1 TB",4G,Yes,No,No,2.0,4,64,5000,15,6.56,720,1612,90,13,5,2,Dual Sim,Yes,No
+96,iQOO 15T,59990,4.6,"Dual Sim, VoLTE","Dimensity 9500, Octa Core",Android v16,5G,Yes,Yes,Yes,4.21,12,256,8000,100,6.82,1440,3168,144,200,16,2,Dual Sim,Yes,No
+97,Samsung Galaxy M57 5G,29990,4.5,"Dual Sim, VoLTE","Exynos, Octa Core",Android v16,5G,Yes,No,No,1.8,8,128,5500,45,6.77,1080,2340,120,50,16,3,Dual Sim,Yes,No
+98,iQOO Neo 11,42990,4.0,"Dual Sim, VoLTE","Snapdragon 8 Elite, Octa Core",Android v16,5G,Yes,Yes,Yes,4.32,12,256,7500,100,6.78,1260,2800,144,50,16,2,Dual Sim,Yes,No
+99,Vivo Y400 Pro 5G,24999,4.1,"Dual Sim, VoLTE","Dimensity 7300, Octa Core",Android v15,5G,Yes,No,Yes,2.5,8,128,5500,90,6.77,1080,2392,120,50,32,2,Dual Sim,Yes,No
+100,Motorola Edge 70 Fusion 5G,32859,4.15,"Dual Sim, VoLTE, Vo","Snapdragon 7s Gen4, Octa Core",Android v16,5G,Yes,Yes,No,2.7,12,256,7000,68,6.78,1272,2772,144,50,32,3,Dual Sim,Yes,No
+101,Honor 600 Pro,54999,4.35,"Dual Sim, VoLTE","Dimensity 8550 Elite, Octa Core",Android v16,5G,Yes,Yes,Yes,3.4,12,256,8000,80,6.57,1264,2728,120,200,50,3,Dual Sim,Yes,No
+102,iQOO 16,74990,4.2,"Dual Sim, VoLTE","Snapdragon 8 Elite Gen 6 Pro, Octa Core",Android v16,5G,Yes,Yes,Yes,1.8,12,256,8500,150,6.89,1440,3168,165,50,50,4,Dual Sim,Yes,No
+103,Xiaomi Redmi Turbo 5 Pro,42990,4.7,"Dual Sim, VoLTE","Dimensity 9500e, Octa Core",Android v16,5G,Yes,Yes,Yes,1.8,12,256,9000,100,6.7,1220,2712,120,50,32,2,Dual Sim,Yes,No
+104,Realme P3 5G,18499,4.55,"Dual Sim, VoLTE","Snapdragon 6 Gen4, Octa Core",Android v15,5G,Yes,Yes,No,2.3,8,256,6000,45,6.67,1080,2400,120,50,16,2,Dual Sim,Yes,No
+105,Nothing Phone 2a,24999,4.35,"Dual Sim, VoLTE","Dimensity 7200 Pro, Octa Core",Android v14,5G,Yes,Yes,No,2.8,8,256,5000,45,6.7,1084,2412,120,50,32,2,Dual Sim,Yes,No
+106,Infinix Note 15 Pro 5G,19990,4.45,"Dual Sim, VoLTE","Dimensity 6100 Plus, Octa Core","Memory Card Supported, upto 2 TB",5G,Yes,No,No,2.2,8,128,5000,66,6.8,1080,2400,144,108,32,3,Dual Sim,Yes,No
+107,Nothing Phone 5a,39990,4.7,"Dual Sim, VoLTE",Octa Core,Android v17,5G,Yes,Yes,No,1.8,8,128,5400,50,6.83,1224,2720,144,508,50,3,Dual Sim,Yes,No
+108,Honor 600 Lite 5G,30999,4.05,"Dual Sim, VoLTE","Dimensity 7100, Octa Core",Android v16,5G,Yes,Yes,No,2.4,8,256,6520,45,6.6,1200,2600,120,108,16,2,Dual Sim,Yes,No
+109,Infinix Note 50 Pro 5G,23990,4.3,"Dual Sim, VoLTE","Dimensity 7200, Octa Core","Memory Card Supported, upto 1 TB",5G,Yes,Yes,Yes,2.8,8,256,5000,65,6.78,1080,2436,144,50,50,3,Dual Sim,Yes,No
+110,OnePlus 15s 5G,59999,4.35,"Dual Sim, VoLTE, Vo",Octa Core,Memory Card Not Supported,5G,Yes,Yes,Yes,1.8,12,256,6500,80,6.3,1216,2640,165,50,50,2,Dual Sim,Yes,No
+111,Honor X9d,31990,4.4,Dual Sim,"Snapdragon 6 Gen4, Octa Core",Android v15,5G,Yes,Yes,Yes,2.3,12,256,8300,66,6.79,1200,2640,120,108,16,2,Dual Sim,No,No
+112,Red Magic 11 Pro,60990,4.6,"Dual Sim, VoLTE","Snapdragon 8 Elite Gen 5, Octa Core",Memory Card Not Supported,5G,Yes,Yes,Yes,4.6,12,256,8000,80,6.85,1216,2688,144,50,16,3,Dual Sim,Yes,No
+113,Poco X8 Pro Max,44390,4.05,"Dual Sim, VoLTE","Dimensity 9500s, Octa Core",Android v16,5G,Yes,No,Yes,3.73,12,256,9000,100,6.83,1280,2772,120,50,20,2,Dual Sim,Yes,No
+114,Oppo Find X9s,79999,4.55,"Dual Sim, VoLTE, eSIM","Dimensity 9500s, Octa Core",Memory Card Not Supported,5G,Yes,Yes,Yes,3.73,12,256,7025,80,6.59,1216,2640,120,50,32,3,Dual Sim,Yes,Yes
+115,Infinix Note 50X 5G,14999,4.6,"Dual Sim, VoLTE","Dimensity 7300 Ultimate, Octa Core",Memory Card (Hybrid),5G,Yes,No,Yes,2.5,8,128,5500,45,6.67,720,1600,120,50,8,2,Dual Sim,Yes,No
+116,Samsung Galaxy S25,56999,4.1,"Dual Sim, VoLTE, Vo, eSIM","Snapdragon 8Elite, Octa Core",Android v15,5G,Yes,Yes,No,4.47,12,128,4000,25,6.2,1080,2340,120,50,12,3,Dual Sim,Yes,Yes
+117,Motorola Moto G56 5G,15990,4.55,"Dual Sim, VoLTE, eSIM","Dimensity 7060, Octa Core","Memory Card (Hybrid), upto 1 TB",5G,Yes,No,No,2.6,8,256,5200,30,6.72,1080,2400,120,50,32,2,Dual Sim,Yes,Yes
+118,OnePlus Nord CE 6 Lite 5G,25999,4.45,"Dual Sim, VoLTE","Dimensity 7400 Apex, Octa Core","Memory Card (Hybrid), upto 2 TB",5G,Yes,No,Yes,2.6,8,128,7000,45,6.72,1080,2400,144,50,8,2,Dual Sim,Yes,No
+119,Vivo X500,57990,4.4,"Dual Sim, VoLTE, eSIM","Dimensity 9600, Octa Core",Memory Card Not Supported,5G,Yes,Yes,Yes,1.8,12,256,7500,90,6.67,1216,2640,120,200,50,3,Dual Sim,Yes,Yes
+120,Vivo X300 Pro 5G,109998,4.35,"Dual Sim, VoLTE","Dimensity 9500, Octa Core",Memory Card Not Supported,5G,Yes,Yes,Yes,4.21,16,512,6510,90,6.78,1260,2800,120,200,50,3,Dual Sim,Yes,No
+121,Infinix GT 30 Pro,29999,4.25,"Dual Sim, VoLTE","Dimensity 8350 Ultimate, Octa Core",Android v15,5G,Yes,Yes,Yes,3.35,8,256,5500,45,6.78,1224,2720,144,108,13,2,Dual Sim,Yes,No
+122,Samsung Galaxy S25 Plus,71800,4.35,"Dual Sim, VoLTE, Vo, eSIM","Snapdragon 8Elite, Octa Core",Android v15,5G,Yes,Yes,No,4.47,12,256,4900,45,6.7,1440,3120,120,50,12,3,Dual Sim,Yes,Yes
+123,Samsung Galaxy A17 5G,20893,4.0,"Dual Sim, VoLTE","Exynos 1330, Octa Core","Memory Card (Hybrid), upto 2 TB",5G,Yes,Yes,No,2.4,8,128,5000,25,6.7,1080,2340,90,50,13,3,Dual Sim,Yes,No
+124,Nothing Phone 3,52999,4.2,"Dual Sim, VoLTE, eSIM","Snapdragon 8s Gen4, Octa Core",Android v15,5G,Yes,Yes,No,3.2,16,512,5500,65,6.67,1260,2800,120,50,50,3,Dual Sim,Yes,Yes
+125,Vivo V70 Lite,27990,4.3,"Dual Sim, VoLTE","Dimensity 7400, Octa Core",Android v16,5G,Yes,Yes,No,2.6,8,256,6500,90,6.77,1080,2392,120,50,32,2,Dual Sim,Yes,No
+126,Motorola Edge 60 Fusion 5G,26799,4.75,"Dual Sim, VoLTE, Vo","Dimensity 7400, Octa Core","Memory Card (Hybrid), upto 1 TB",5G,Yes,No,No,2.5,12,256,5500,68,6.7,1220,2712,120,50,32,2,Dual Sim,Yes,No
+127,OPPO K15 Pro,42999,4.4,"Dual Sim, VoLTE","Dimensity 8500, Octa Core",Memory Card Not Supported,5G,Yes,Yes,Yes,3.4,12,256,7500,80,6.59,1256,2760,144,50,16,2,Dual Sim,Yes,No
+128,Xiaomi 17T 5G,64999,4.2,"Dual Sim, VoLTE, eSIM","Dimensity 8500 Ultra, Octa Core",Android v16,5G,Yes,Yes,Yes,3.4,12,512,6500,67,6.59,1268,2756,120,50,32,3,Dual Sim,Yes,Yes
+129,iQOO 15,81999,4.05,"Dual Sim, VoLTE","Snapdragon 8 Elite Gen 5, Octa Core",Android v16,5G,Yes,Yes,Yes,4.6,16,512,7000,100,6.85,1440,3168,144,50,32,3,Dual Sim,Yes,No
+130,Google Pixel 10 Pro,109999,4.35,"Dual Sim, VoLTE, Vo, eSIM","Tensor G5, Octa Core",Android v16,5G,Yes,Yes,No,3.78,16,256,4870,30,6.3,1280,2856,120,50,42,3,Dual Sim,Yes,Yes
+131,Realme P4 5G,25999,4.4,"Dual Sim, VoLTE","Dimensity 7400 Ultra, Octa Core",Android v15,5G,Yes,No,Yes,2.6,8,256,7000,80,6.77,1080,2392,144,50,16,2,Dual Sim,Yes,No
+132,Realme P5 Pro 5G,34999,4.4,"Dual Sim, VoLTE",Octa Core,Android v16,5G,Yes,No,No,1.8,8,256,10000,100,6.82,1264,2780,144,50,50,3,Dual Sim,Yes,No
+133,Motorola Edge 60 Pro,38449,4.15,"Dual Sim, VoLTE, Vo","Dimensity 8350 Extreme, Octa Core",Android v15,5G,Yes,Yes,No,3.35,16,512,6000,90,6.7,1220,2712,120,50,50,3,Dual Sim,Yes,No
+134,iQOO Z10 Turbo,21990,4.45,"Dual Sim, VoLTE","Dimensity 8400, Octa Core",Android v15,5G,Yes,Yes,Yes,3.25,12,256,7620,90,6.78,1260,2800,144,50,16,2,Dual Sim,Yes,No
+135,Samsung Galaxy M17e 5G,15499,4.2,"Dual Sim, VoLTE","Dimensity 6300, Octa Core","Memory Card (Hybrid), upto 2 TB",5G,Yes,No,No,2.4,6,128,6000,25,6.7,720,1600,120,50,8,2,Dual Sim,Yes,No
+136,iQOO Neo 11R,29990,4.45,"Dual Sim, VoLTE",Octa Core,Android v16,5G,Yes,Yes,Yes,1.8,12,256,6700,100,6.78,1260,2800,144,50,32,2,Dual Sim,Yes,No
+137,Motorola Moto G67 Power 5G,25990,4.5,"Dual Sim, VoLTE","Snapdragon 7s Gen2, Octa Core",Android v15,5G,Yes,No,No,2.4,12,256,7000,30,6.7,1080,2400,120,50,32,2,Dual Sim,Yes,No
+138,OnePlus Nord 5,39999,4.75,"Dual Sim, VoLTE","Snapdragon 8s Gen3, Octa Core",Android v15,5G,Yes,Yes,Yes,3.0,12,512,6800,80,6.83,1272,2800,144,50,50,2,Dual Sim,Yes,No
+139,Sony Xperia 1 VIII,149990,4.65,"Dual Sim, VoLTE, eSIM","Snapdragon 8 Elite Gen 5, Octa Core",Memory Card (Hybrid),5G,Yes,Yes,No,4.6,12,256,5000,30,6.5,1080,2340,120,48,12,3,Dual Sim,Yes,Yes
+140,Xiaomi 17 5G,89998,4.2,"Dual Sim, VoLTE, Vo, eSIM","Snapdragon 8 Elite Gen 5, Octa Core",Android v16,5G,Yes,Yes,Yes,4.6,12,512,6330,100,6.3,1220,2656,120,50,50,3,Dual Sim,Yes,Yes
+141,Vivo V60 Lite 5G,24990,4.65,"Dual Sim, VoLTE","Dimensity 7360 Turbo, Octa Core",Android v15,5G,Yes,Yes,No,2.5,8,256,6500,90,6.77,1080,2392,120,50,32,2,Dual Sim,Yes,No
+142,Vivo V70 Elite,54999,4.25,"Dual Sim, VoLTE","Snapdragon 8s Gen3, Octa Core",Memory Card Not Supported,5G,Yes,Yes,Yes,3.0,8,256,6500,90,6.59,1260,2750,120,50,50,3,Dual Sim,Yes,No
+143,Vivo V70 FE 5G,41849,4.7,"Dual Sim, VoLTE","Dimensity 7360 Turbo, Octa Core",Memory Card Not Supported,5G,Yes,Yes,Yes,2.5,12,256,7000,90,6.83,1260,2800,120,200,50,2,Dual Sim,Yes,No
+144,Samsung Galaxy A26 5G,22490,4.15,"Dual Sim, VoLTE","Exynos 1380, Octa Core","Memory Card (Hybrid), upto 2 TB",5G,Yes,Yes,No,2.4,8,128,5000,25,6.7,1080,2340,120,50,13,3,Dual Sim,Yes,No
+145,Nubia Z70 Ultra,53990,4.4,"Dual Sim, VoLTE","Snapdragon 8 Elite, Octa Core",Android v15,5G,Yes,Yes,Yes,4.32,12,256,6150,80,6.85,1216,2688,144,64,16,3,Dual Sim,Yes,No
+146,Samsung Galaxy M47 5G,22990,4.6,"Dual Sim, VoLTE",Octa Core,"Memory Card (Hybrid), upto 1 TB",5G,Yes,Yes,No,1.8,8,128,6000,25,6.67,1080,2400,120,50,32,3,Dual Sim,Yes,No
+147,Oppo F31 5G,26890,4.3,"Dual Sim, VoLTE","Dimensity 6300, Octa Core",Memory Card (Hybrid),5G,Yes,No,Yes,2.4,8,128,7000,80,6.57,1080,2412,120,50,16,2,Dual Sim,Yes,No
+148,Motorola Edge 50 5G,22990,4.6,"Dual Sim, VoLTE, Vo","Snapdragon 7 Gen1 AE, Octa Core",Android v14,5G,Yes,Yes,No,2.5,8,256,5000,68,6.67,1220,2712,120,50,32,3,Dual Sim,Yes,No
+149,Samsung Galaxy A07 5G,17499,4.2,"Dual Sim, VoLTE","Dimensity 6300, Octa Core","Memory Card Supported, upto 2 TB",5G,Yes,No,No,2.4,6,128,6000,25,6.74,720,1600,120,50,8,2,Dual Sim,Yes,No
+150,Oppo F33,31999,4.75,"Dual Sim, VoLTE","Dimensity 6360 MAX, Octa Core",Memory Card (Hybrid),5G,Yes,No,Yes,1.8,6,128,7000,80,6.57,1080,2372,120,50,16,2,Dual Sim,Yes,No
+151,Vivo V80 Elite 5G,52990,4.0,"Dual Sim, VoLTE","Snapdragon 8s Gen4, Octa Core",Memory Card Not Supported,5G,Yes,Yes,Yes,3.2,8,256,7000,100,6.67,1260,2750,144,50,50,3,Dual Sim,Yes,No
+152,Vivo X300 FE,89999,4.3,"Dual Sim, VoLTE, eSIM","Snapdragon 8 Gen5, Octa Core",Memory Card Not Supported,5G,Yes,Yes,Yes,3.8,12,512,6500,90,6.31,1216,2640,120,50,50,3,Dual Sim,Yes,Yes
+153,OnePlus 16R 5G,50999,4.3,"Dual Sim, VoLTE",Octa Core,Memory Card Not Supported,5G,Yes,Yes,Yes,1.8,12,256,7500,120,6.82,1264,2780,165,50,32,3,Dual Sim,Yes,No
+154,Infinix Hot 60 5G,17999,4.05,"Dual Sim, VoLTE","Dimensity 7020, Octa Core","Memory Card (Hybrid), upto 2 TB",5G,Yes,No,No,2.2,6,128,5200,18,6.7,720,1600,120,50,8,2,Dual Sim,Yes,No
+155,Motorola Edge 60 5G,27110,4.7,"Dual Sim, VoLTE, Vo","Dimensity 7400, Octa Core","Memory Card (Hybrid), upto 1 TB",5G,Yes,Yes,No,2.6,12,256,5500,68,6.7,1220,2712,120,50,50,3,Dual Sim,Yes,No
+156,OnePlus Nord 4 5G,29999,4.0,"Dual Sim, VoLTE","Snapdragon 7+ Gen3, Octa Core",Android v14,5G,Yes,Yes,Yes,2.8,8,256,5500,100,6.74,1240,2772,120,50,16,2,Dual Sim,Yes,No
+157,Honor 200,29999,4.65,"Dual Sim, VoLTE","Snapdragon 7 Gen3, Octa Core",Android v14,5G,Yes,Yes,No,2.63,8,256,5200,100,6.7,1200,2664,120,50,50,3,Dual Sim,Yes,No
+158,Infinix Note 50 Pro Plus 5G,31990,4.6,"Dual Sim, VoLTE","Dimensity 8350, Octa Core",Android v15,5G,Yes,Yes,Yes,3.35,12,256,5200,100,6.78,1080,2436,144,50,32,3,Dual Sim,Yes,No
+159,Infinix Smart 8 HD,6699,4.75,"Dual Sim, VoLTE","Unisoc T606, Octa Core","Memory Card Supported, upto 2 TB",4G,Yes,No,No,1.6,3,64,5000,10,6.6,720,1612,90,13,8,2,Dual Sim,Yes,No
+160,OnePlus Ace 7,39990,4.1,"Dual Sim, VoLTE, Vo","Snapdragon 8 Elite Gen 5, Octa Core",Memory Card Not Supported,5G,Yes,Yes,Yes,4.6,12,256,8000,120,6.83,1272,2800,165,50,50,2,Dual Sim,Yes,No
+161,Vivo X200 FE,54999,4.65,"Dual Sim, VoLTE","Dimensity 9300 Plus, Octa Core",Memory Card Not Supported,5G,Yes,Yes,Yes,3.25,12,256,6500,90,6.31,1216,2640,120,50,50,3,Dual Sim,Yes,No
+162,iQOO Z10 Lite,16075,4.6,"Dual Sim, VoLTE","Dimensity 6300, Octa Core",Android v15,5G,Yes,No,No,2.4,4,128,6000,15,6.74,720,1600,90,50,5,2,Dual Sim,Yes,No
+163,Tecno Pova 7 Ultra,22990,4.35,"Dual Sim, VoLTE","Dimensity 8350, Octa Core",Android v15,5G,Yes,Yes,Yes,3.35,8,256,6000,70,6.67,1260,2800,144,108,13,2,Dual Sim,Yes,No
+164,Xiaomi Redmi 14C 5G,16999,4.55,"Dual Sim, VoLTE","Snapdragon 4 Gen2, Octa Core","Memory Card Supported, upto 1 TB",5G,Yes,No,No,2.2,4,128,5160,18,6.88,720,1640,120,50,8,2,Dual Sim,Yes,No
+165,Motorola Moto G87,27990,4.55,"Dual Sim, VoLTE, eSIM","Dimensity 6400, Octa Core",Memory Card (Hybrid),5G,Yes,Yes,No,2.5,8,256,5200,30,6.78,1272,2772,120,200,32,2,Dual Sim,Yes,Yes
+166,Realme GT 7,43999,4.7,"Dual Sim, VoLTE, Vo","Dimensity 9400e, Octa Core",Memory Card Not Supported,5G,Yes,Yes,Yes,3.4,12,512,7000,120,6.78,1264,2780,120,50,32,3,Dual Sim,Yes,No
+167,Poco M8,19628,4.25,"Dual Sim, VoLTE","Snapdragon 6 Gen3, Octa Core","Memory Card (Hybrid), upto 1 TB",5G,Yes,No,Yes,1.8,6,128,5520,45,6.77,1080,2392,120,50,20,2,Dual Sim,Yes,No
+168,Vivo Y04,8990,4.45,"Dual Sim, VoLTE","Unisoc T7225, Octa Core","Memory Card Supported, upto 1 TB",4G,Yes,No,No,2.0,4,64,5000,18,6.74,720,1600,90,13,5,2,Dual Sim,Yes,No
+169,Vivo Y300t,13990,4.1,"Dual Sim, VoLTE","Dimensity 7300, Octa Core",Memory Card Not Supported,5G,Yes,Yes,Yes,2.5,8,128,6500,44,6.72,1080,2408,120,50,8,2,Dual Sim,Yes,No
+170,HMD Vibe 5G,9999,4.75,"Dual Sim, VoLTE","Unisoc T760, Octa Core",Android v15,5G,Yes,No,No,1.8,4,128,5000,18,6.67,720,1604,90,50,8,2,Dual Sim,Yes,No
+171,Realme 15T 5G,23490,4.3,"Dual Sim, VoLTE","Dimensity 6400 Max, Octa Core","Memory Card (Hybrid), upto 2 TB",5G,Yes,No,Yes,2.5,8,128,7000,60,6.57,1080,2372,120,50,50,2,Dual Sim,Yes,No
+172,Vivo T5 Pro 5G,39999,4.3,"Dual Sim, VoLTE, Vo","Snapdragon 7s Gen4, Octa Core",Memory Card Not Supported,5G,Yes,No,Yes,2.7,12,256,9020,90,6.83,1260,2800,144,50,32,2,Dual Sim,Yes,No
+173,Vertu Metavertu 2,425999,4.65,"Dual Sim, VoLTE","Snapdragon 8 Gen2, Octa Core",Memory Card Not Supported,5G,Yes,Yes,No,3.2,12,512,5100,65,6.78,1260,2800,120,50,16,3,Dual Sim,Yes,No
+174,Motorola Moto G34 5G,14999,4.25,"Dual Sim, VoLTE, Vo","Snapdragon 695, Octa Core","Memory Card (Hybrid), upto 1 TB",5G,Yes,No,No,2.2,8,128,5000,18,6.5,720,1600,120,50,16,2,Dual Sim,Yes,No
+175,Vivo X400,79990,4.25,"Dual Sim, VoLTE, eSIM",Octa Core,Memory Card Not Supported,5G,Yes,Yes,Yes,1.8,12,256,7000,100,6.45,1216,2640,120,200,50,3,Dual Sim,Yes,Yes
+176,Tecno Pova Slim 5G,20999,4.15,"Dual Sim, VoLTE","Dimensity 6400, Octa Core",Android v15,5G,Yes,No,Yes,2.5,8,128,5160,45,6.78,1224,2720,144,50,13,2,Dual Sim,Yes,No
+177,Infinix HOT 70,12990,4.65,"Dual Sim, VoLTE","Dimensity 7050, Octa Core","Memory Card (Hybrid), upto 2 TB",5G,Yes,No,No,2.6,6,128,5800,33,6.78,720,1600,120,50,16,2,Dual Sim,Yes,No
+178,Huawei Pura 90 Pro,89990,4.4,Dual Sim,"Kirin 9030S, Octa Core",HarmonyOS v6.1,5G,Yes,Yes,Yes,1.8,12,256,6000,66,6.6,1256,2760,120,50,13,3,Dual Sim,No,No
+179,Motorola Signature,61490,4.3,"Dual Sim, VoLTE, Vo","Snapdragon 8 Gen5, Octa Core",Android v16,5G,Yes,Yes,No,3.8,16,512,5200,90,6.8,1264,2780,165,50,50,3,Dual Sim,Yes,No
+180,Infinix GT 50 Pro,37990,4.7,"Dual Sim, VoLTE","Dimensity 8400 Ultimate, Octa Core",Android v16,5G,Yes,Yes,Yes,3.25,12,256,6150,45,6.78,1208,2644,144,50,13,2,Dual Sim,Yes,No
+181,Motorola Edge 70 Pro 5G,41685,4.5,"Dual Sim, VoLTE, Vo","Dimensity 8500 Extreme, Octa Core",Android v16,5G,Yes,Yes,No,3.4,12,256,6500,90,6.8,1272,2772,144,50,50,2,Dual Sim,Yes,No
+182,iQOO 15 Ultra,99990,4.75,"Dual Sim, VoLTE","Snapdragon 8 Elite Gen 5, Octa Core",Android v16,5G,Yes,Yes,Yes,4.6,16,256,7400,100,6.85,1440,3168,144,50,32,3,Dual Sim,Yes,No
+183,OnePlus 13,64999,4.25,"Dual Sim, VoLTE, Vo, eSIM","Snapdragon 8 Elite, Octa Core",Memory Card Not Supported,5G,Yes,Yes,Yes,4.32,16,512,6000,100,6.82,1440,3168,120,50,32,3,Dual Sim,Yes,Yes
+184,Samsung Galaxy F15 5G,13499,4.35,"Dual Sim, VoLTE","Dimensity 6100 Plus, Octa Core","Memory Card (Hybrid), upto 1 TB",5G,Yes,No,No,2.2,4,128,6000,25,6.45,1080,2340,90,50,13,3,Dual Sim,Yes,No
+185,Nothing Phone 3a Lite,24999,4.3,"Dual Sim, VoLTE","Dimensity 7300 Pro, Octa Core","Memory Card (Hybrid), upto 2 TB",5G,Yes,Yes,No,2.5,8,256,5000,33,6.77,1084,2392,120,50,16,3,Dual Sim,Yes,No
+186,Google Pixel 11,79990,4.0,"Dual Sim, VoLTE, Vo, eSIM","Tensor G6, Octa Core",Android v17,5G,Yes,Yes,No,1.8,12,128,5000,33,6.31,1080,2424,120,50,12,3,Dual Sim,Yes,Yes
+187,Samsung Galaxy M35 5G,19999,4.3,"Dual Sim, VoLTE","Exynos 1380, Octa Core","Memory Card (Hybrid), upto 1 TB",5G,Yes,Yes,No,2.4,6,128,6000,25,6.6,1080,2340,120,50,13,3,Dual Sim,Yes,No
+188,Xiaomi Redmi Note 15 SE 5G,22884,4.05,"Dual Sim, VoLTE","Snapdragon 6 Gen3, Octa Core","Memory Card (Hybrid), upto 1 TB",5G,Yes,No,Yes,2.4,8,128,5800,45,6.77,2392,1080,120,50,20,2,Dual Sim,Yes,No
+189,Realme Narzo Power 5G,29999,4.5,"Dual Sim, VoLTE","Dimensity 7400 Ultra, Octa Core",Memory Card Not Supported,5G,Yes,No,Yes,2.6,8,256,10001,80,6.8,1280,2800,144,50,16,2,Dual Sim,Yes,No
+190,OnePlus Turbo 6V,24990,4.2,"Dual Sim, VoLTE","Snapdragon 7s Gen 4, Octa Core",Memory Card Not Supported,5G,Yes,Yes,Yes,2.7,8,256,9000,80,6.78,1272,2772,144,50,16,2,Dual Sim,Yes,No
+191,Google Pixel 10 Pro XL,118900,4.35,"Dual Sim, VoLTE, Vo, eSIM","Tensor G5, Octa Core",Android v16,5G,Yes,Yes,No,3.78,16,256,5200,45,6.8,1344,2992,120,50,42,3,Dual Sim,Yes,Yes
+192,Xiaomi Redmi A5 5G,9990,4.15,"Dual Sim, VoLTE","Snapdragon 4 Gen3, Octa Core","Memory Card Supported, upto 1 TB",5G,Yes,Yes,No,1.8,4,128,5500,33,6.78,1080,2400,120,50,8,3,Dual Sim,Yes,No
+193,Xiaomi 17 Ultra,139997,4.15,"Dual Sim, VoLTE, Vo, eSIM","Snapdragon 8 Elite Gen 5, Octa Core",Memory Card Not Supported,5G,Yes,Yes,Yes,4.6,16,512,6000,90,6.9,1200,2608,120,200,50,3,Dual Sim,Yes,Yes
+194,Realme P4 Power 5G,33999,4.75,"Dual Sim, VoLTE","Dimensity 7400 Ultra, Octa Core",Memory Card Not Supported,5G,Yes,No,Yes,2.6,12,256,10001,80,6.8,1280,2800,144,50,16,2,Dual Sim,Yes,No
+195,Oppo K13,24999,4.15,"Dual Sim, VoLTE","Snapdragon 6 Gen4, Octa Core",Android v15,5G,Yes,No,Yes,2.3,8,256,7000,80,6.67,1080,2400,120,50,16,2,Dual Sim,Yes,No
+196,Motorola Edge 50 Fusion,20849,4.65,"Dual Sim, VoLTE, Vo","Snapdragon 7s Gen2, Octa Core",Memory Card Not Supported,5G,Yes,Yes,No,2.4,8,128,5000,68,6.67,1080,2400,144,50,32,2,Dual Sim,Yes,No
+197,Samsung Galaxy F36 5G,20780,4.55,"Dual Sim, VoLTE","Exynos 1380, Octa Core","Memory Card (Hybrid), upto 2 TB",5G,Yes,Yes,No,2.4,8,128,5000,25,6.7,1080,2340,120,50,13,3,Dual Sim,Yes,No
+198,OPPO Reno 14 Pro 5G,54999,4.65,"Dual Sim, VoLTE, eSIM","Dimensity 8450, Octa Core",Android v15,5G,Yes,Yes,Yes,3.25,12,256,6200,80,6.83,1272,2800,120,50,50,3,Dual Sim,Yes,Yes
+199,Poco C75 5G,10999,4.1,"Dual Sim, VoLTE","Snapdragon 4s Gen2, Octa Core","Memory Card Supported, upto 1 TB",5G,Yes,No,No,2.0,4,64,5160,18,6.88,720,1650,120,50,5,2,Dual Sim,Yes,No
+200,iQOO Z9s 5G,19999,4.65,"Dual Sim, VoLTE","Dimensity 7300, Octa Core",Android v14,5G,Yes,No,No,2.5,8,128,5500,44,6.77,1080,2392,120,50,16,2,Dual Sim,Yes,No
+201,Ai+ Nova 2 Pro,12999,4.75,"Dual Sim, VoLTE",Octa Core,"Memory Card Supported, upto 1 TB",5G,Yes,No,No,2.6,6,128,6000,18,6.8,720,1600,120,48,13,2,Dual Sim,Yes,No
+202,Tecno Camon 40 Pro 4G,17990,4.75,"Dual Sim, VoLTE","Helio G100, Octa Core",Android v15,4G,Yes,Yes,Yes,2.2,8,256,5200,45,6.78,1080,2436,120,50,50,2,Dual Sim,Yes,No
+203,Vivo Y28e 5G,11499,4.35,"Dual Sim, VoLTE","Dimensity 6300, Octa Core","Memory Card (Hybrid), upto 1 TB",5G,Yes,No,No,2.4,4,128,5000,15,6.56,720,1612,90,13,5,2,Dual Sim,Yes,No
+204,OnePlus Nord CE 4 Lite 5G,19999,4.7,"Dual Sim, VoLTE","Snapdragon 695, Octa Core","Memory Card (Hybrid), upto 2 TB",5G,Yes,No,No,2.2,8,128,5500,80,6.67,1080,2400,120,50,16,2,Dual Sim,Yes,No
+205,Lava Bold 2 5G,15499,4.05,"Dual Sim, VoLTE, Vo","Dimensity 7060, Octa Core",Memory Card (Hybrid),5G,Yes,No,No,2.6,6,128,5000,33,6.67,1080,2400,120,50,8,2,Dual Sim,Yes,No
+206,Poco X9 Pro,34990,4.4,"Dual Sim, VoLTE","Dimensity 9500, Octa Core",Android v17,5G,Yes,No,Yes,1.8,8,256,7000,120,6.67,2756,1268,144,50,32,2,Dual Sim,Yes,No
+207,Xiaomi Redmi Note 15 5G,28999,4.6,"Dual Sim, VoLTE","Snapdragon 6 Gen3, Octa Core","Memory Card (Hybrid), upto 1 TB",5G,Yes,Yes,Yes,2.4,8,256,5520,45,6.77,1080,2392,120,108,20,2,Dual Sim,Yes,No
+208,Oppo K13 Turbo Pro,33999,4.1,"Dual Sim, VoLTE","Snapdragon 8s Gen4, Octa Core",Memory Card Not Supported,5G,Yes,No,Yes,3.2,12,256,7000,80,6.8,1280,2800,120,50,16,2,Dual Sim,Yes,No
+209,iQOO Neo 10,44999,4.5,"Dual Sim, VoLTE","Snapdragon 8s Gen4, Octa Core",Android v15,5G,Yes,Yes,Yes,3.2,12,256,7000,120,6.78,1260,2800,144,50,32,2,Dual Sim,Yes,No
+210,Samsung Galaxy M56,26499,4.55,"Dual Sim, VoLTE","Exynos 1480, Octa Core",Android v15,5G,Yes,No,No,2.7,8,256,5000,45,6.74,1080,2340,120,50,12,3,Dual Sim,Yes,No
+211,Tecno Pova Curve 2,24999,4.5,"Dual Sim, VoLTE","Dimensity 7100, Octa Core",Android v16,5G,Yes,No,Yes,2.4,8,128,8000,45,6.78,1208,2644,144,50,13,2,Dual Sim,Yes,No
+212,Realme 17 Pro Plus 5G,42990,4.05,"Dual Sim, VoLTE",Octa Core,Android v17,5G,Yes,Yes,Yes,1.8,8,128,8000,80,6.8,1280,2800,144,200,50,3,Dual Sim,Yes,No
+213,Realme 17 Pro 5G,33990,4.5,"Dual Sim, VoLTE",Octa Core,Memory Card Not Supported,5G,Yes,No,No,1.8,8,128,7500,100,6.83,1272,2772,144,200,50,2,Dual Sim,Yes,No
+214,Vivo Y31d,11990,4.1,"Dual Sim, VoLTE","Snapdragon 6s Gen 2 4G, Octa Core",Android v16,4G,Yes,No,Yes,2.9,6,128,7200,444,6.75,720,1570,120,50,8,2,Dual Sim,Yes,No
+215,Red Magic 11 Air,46990,4.35,"Dual Sim, VoLTE","Snapdragon 8 Elite, Octa Core",Android v16,5G,Yes,Yes,Yes,4.32,12,256,7000,120,6.85,1216,2688,144,50,16,2,Dual Sim,Yes,No
+216,Honor Win,49990,4.55,"Dual Sim, VoLTE","Snapdragon 8 Elite Gen 5, Octa Core",Android v16,5G,Yes,Yes,Yes,4.6,12,256,10000,100,6.83,1272,2800,185,50,50,3,Dual Sim,Yes,No
+217,Vivo V50 5G,34999,4.6,"Dual Sim, VoLTE","Snapdragon 7 Gen3, Octa Core",Memory Card Not Supported,5G,Yes,No,No,2.63,8,128,6000,90,6.77,1080,2392,120,50,50,2,Dual Sim,Yes,No
+218,Red Magic 11S Pro,79990,4.25,Dual Sim,"Snapdragon 8 Elite Gen 5, Octa Core",Android v16,5G,Yes,Yes,Yes,4.6,12,256,7500,80,6.85,1216,2688,144,50,16,2,Dual Sim,No,No
+219,OPPO K15 Pro Plus,49999,4.4,"Dual Sim, VoLTE","Dimensity 9500s, Octa Core",Memory Card Not Supported,5G,Yes,Yes,Yes,3.73,12,256,8000,100,6.78,1272,2772,165,50,16,2,Dual Sim,Yes,No
+220,Honor 600,59999,4.1,"Dual Sim, VoLTE","Snapdragon 7 Gen4, Octa Core",Android v16,5G,Yes,Yes,Yes,2.8,8,128,8600,80,6.57,1264,2728,120,200,50,2,Dual Sim,Yes,No
+221,Vivo V70 Elite 5G,61999,4.75,"Dual Sim, VoLTE","Snapdragon 8s Gen3, Octa Core",Memory Card Not Supported,5G,Yes,Yes,Yes,3.0,12,512,6500,90,6.59,1260,2750,120,50,50,3,Dual Sim,Yes,No
+222,Vivo T4 Pro 5G,34890,4.0,"Dual Sim, VoLTE, Vo","Snapdragon 7 Gen4, Octa Core",Memory Card Not Supported,5G,Yes,No,Yes,2.8,12,256,6500,90,6.77,1080,2392,120,50,32,3,Dual Sim,Yes,No
+223,Vivo V50e,25994,4.15,"Dual Sim, VoLTE","Dimensity 7300, Octa Core",Memory Card Not Supported,5G,Yes,No,No,2.5,8,256,5600,90,6.77,1080,2392,120,50,50,2,Dual Sim,Yes,No
+224,Nubia Red Magic 10 Pro 5G,59990,4.05,"Dual Sim, VoLTE","Snapdragon 8 Elite, Octa Core",Memory Card Not Supported,5G,Yes,Yes,Yes,4.32,12,256,6500,80,6.85,1216,2688,144,50,16,3,Dual Sim,Yes,No
+225,Vivo Y11 5G,16999,4.75,"Dual Sim, VoLTE","Dimensity 6300, Octa Core","Memory Card (Hybrid), upto 2 TB",5G,Yes,No,Yes,2.4,4,128,6500,15,6.74,720,1600,120,13,5,2,Dual Sim,Yes,No
+226,Realme GT 8T,36999,4.4,"Dual Sim, VoLTE, Vo",Octa Core,Memory Card Not Supported,5G,Yes,Yes,No,1.8,8,256,7000,120,6.8,1280,2800,120,50,32,2,Dual Sim,Yes,No
+227,Realme Narzo 80 Pro 5G,23999,4.7,"Dual Sim, VoLTE","Dimensity 7400, Octa Core",Android v15,5G,Yes,No,No,2.6,8,256,6000,80,6.72,1080,2392,120,50,16,2,Dual Sim,Yes,No
+228,Motorola Moto G65 5G,16990,4.6,"Dual Sim, VoLTE, Vo","Dimensity 7300, Octa Core","Memory Card (Hybrid), upto 1 TB",5G,Yes,No,No,2.5,8,128,6000,45,6.67,1080,2400,120,50,32,2,Dual Sim,Yes,No
+229,Vivo X200 5G,61999,4.6,"Dual Sim, VoLTE","Dimensity 9400, Octa Core",Memory Card Not Supported,5G,Yes,Yes,Yes,3.63,12,256,5800,90,6.67,1260,2800,120,50,32,3,Dual Sim,Yes,No
+230,OnePlus 12 5G,49659,4.45,"Dual Sim, VoLTE, Vo, eSIM","Snapdragon 8 Gen3, Octa Core",Memory Card Not Supported,5G,Yes,Yes,Yes,3.3,12,256,5400,100,6.82,1440,3168,120,64,32,3,Dual Sim,Yes,Yes
+231,OPPO K14 5G,21999,4.25,"Dual Sim, VoLTE","Dimensity 6300, Octa Core",Memory Card (Hybrid),5G,Yes,Yes,Yes,2.4,6,256,7000,45,6.75,720,1570,120,50,8,2,Dual Sim,Yes,No
+232,Xiaomi Redmi 16C 5G,13999,4.65,"Dual Sim, VoLTE",Octa Core,"Memory Card Supported, upto 1 TB",5G,Yes,No,No,1.8,4,128,6500,33,6.91,720,1600,120,50,16,2,Dual Sim,Yes,No
+233,OnePlus 15R,59999,4.1,"Dual Sim, VoLTE, Vo","Snapdragon 8 Gen5, Octa Core",Memory Card Not Supported,5G,Yes,Yes,Yes,3.84,12,512,7400,80,6.83,1272,2800,165,50,32,2,Dual Sim,Yes,No
+234,Huawei Mate 80 RS Ultimate,159990,4.7,Dual Sim,Kirin 9030,HarmonyOS v6.0,5G,Yes,Yes,Yes,1.8,20,512,6000,100,6.9,1320,2848,120,50,13,4,Dual Sim,No,No
+235,Lava Bold N2 5G,12499,4.45,"Dual Sim, VoLTE","Unisoc T8200, Octa Core","Memory Card Supported, upto 1 TB",5G,Yes,No,No,1.8,4,64,6000,18,6.75,720,1600,120,13,5,2,Dual Sim,Yes,No
+236,Google Pixel 7A,27899,4.7,"Dual Sim, VoLTE","Tensor G2, Octa Core",Memory Card Not Supported,5G,Yes,Yes,No,2.85,8,128,4385,18,6.1,1080,2400,90,64,13,2,Dual Sim,Yes,No
+237,Realme Narzo 100 Lite,14249,4.1,"Dual Sim, VoLTE","Dimensity 6300, Octa Core","Memory Card (Hybrid), upto 2 TB",5G,Yes,No,No,2.4,4,64,7000,15,6.8,720,1570,144,13,5,2,Dual Sim,Yes,No
+238,Realme GT 8 Pro,78999,4.0,"Dual Sim, VoLTE","Snapdragon 8 Elite Gen 5, Octa Core",Memory Card Not Supported,5G,Yes,Yes,Yes,4.6,16,512,7000,120,6.79,1440,3136,144,200,32,3,Dual Sim,Yes,No
+239,OnePlus 15T,59999,4.65,"Dual Sim, VoLTE, Vo","Snapdragon 8 Elite Gen 5, Octa Core",Memory Card Not Supported,5G,Yes,Yes,Yes,4.6,12,256,7500,100,6.32,1216,2640,165,50,32,2,Dual Sim,Yes,No
+240,Samsung Galaxy M07 4G,9999,4.75,Dual Sim,"Helio G99, Octa Core",Memory Card Supported,4G,Yes,No,No,2.2,4,64,5000,25,6.7,720,1600,60,50,8,2,Dual Sim,No,No
+241,Nubia Z80 Ultra,61990,4.45,"Dual Sim, VoLTE","Snapdragon 8 Elite Gen 5, Octa Core",Android v16,5G,Yes,Yes,Yes,4.6,12,512,7200,90,6.85,1216,2688,144,64,16,3,Dual Sim,Yes,No
+242,Nothing Phone 3a,28999,4.75,"Dual Sim, VoLTE","Snapdragon 7s Gen3, Octa Core",Android v15,5G,Yes,Yes,No,2.5,12,256,5000,50,6.77,1080,2392,120,50,32,3,Dual Sim,Yes,No
+243,Realme C75,9990,4.05,"Dual Sim, VoLTE","Helio G92 Max, Octa Core",Memory Card Supported,4G,Yes,Yes,No,2.0,8,128,6000,45,6.72,1080,2400,60,50,8,2,Dual Sim,Yes,No
+244,CMF Phone,19999,4.05,"Dual Sim, VoLTE","Dimensity 7400, Octa Core","Memory Card (Hybrid), upto 1.02 TB",5G,Yes,No,No,2.6,6,128,5000,33,6.3,1080,2400,120,50,32,2,Dual Sim,Yes,No
+245,Samsung Galaxy A57,56108,4.6,"Dual Sim, VoLTE, eSIM","Exynos 1680, Octa Core",Memory Card Not Supported,5G,Yes,Yes,No,2.9,12,256,5000,45,6.7,1080,2340,120,50,12,3,Dual Sim,Yes,Yes
+246,iQOO Z11x 5G,24999,4.25,"Dual Sim, VoLTE","Dimensity 7400 Turbo, Octa Core",Android v16,5G,Yes,No,Yes,2.6,8,128,7200,44,6.76,1080,2344,120,50,32,2,Dual Sim,Yes,No
+247,Vivo V70 5G,54999,4.1,"Dual Sim, VoLTE","Snapdragon 7 Gen4, Octa Core",Memory Card Not Supported,5G,Yes,Yes,Yes,2.8,12,512,6500,90,6.59,1260,2750,120,50,50,3,Dual Sim,Yes,No
+248,OnePlus Ace 6,31990,4.5,"Dual Sim, VoLTE, Vo","Snapdragon 8 Elite, Octa Core",Memory Card Not Supported,5G,Yes,Yes,Yes,4.32,12,256,7800,120,6.83,1272,2800,165,50,16,2,Dual Sim,Yes,No
+249,Vivo T4 5G,28999,4.5,"Dual Sim, VoLTE","Snapdragon 7s Gen3, Octa Core",Memory Card Not Supported,5G,Yes,No,Yes,2.5,12,256,7300,90,6.77,1080,2392,120,50,32,2,Dual Sim,Yes,No
+250,Samsung Galaxy F16 5G,15499,4.65,"Dual Sim, VoLTE","Dimensity 6300, Octa Core","Memory Card (Hybrid), upto 1.5 TB",5G,Yes,Yes,No,2.4,8,128,5000,25,6.7,1080,2340,90,50,13,3,Dual Sim,Yes,No
+251,OnePlus 13T,39990,4.35,"Dual Sim, VoLTE, Vo, eSIM","Snapdragon 8 Elite, Octa Core",Memory Card Not Supported,5G,Yes,Yes,Yes,4.32,12,256,6260,80,6.32,1216,2640,120,50,16,2,Dual Sim,Yes,Yes
+252,Infinix Note 60 Pro 5G,35999,4.35,"Dual Sim, VoLTE","Snapdragon 7s Gen4, Octa Core","Memory Card Supported, upto 1 TB",5G,Yes,Yes,Yes,2.4,8,256,6500,90,6.78,1208,2644,144,50,13,2,Dual Sim,Yes,No
+253,Poco X8 Pro Max 5G,48999,4.05,"Dual Sim, VoLTE","Dimensity 9500s, Octa Core",Android v16,5G,Yes,No,Yes,3.73,12,512,9000,100,6.83,1280,2772,120,50,20,2,Dual Sim,Yes,No
+254,Xiaomi Redmi Note 15 Pro 5G,33999,4.5,"Dual Sim, VoLTE, eSIM","Dimensity 7400 Ultra, Octa Core",Android v15,5G,Yes,No,Yes,2.6,8,256,6580,45,6.83,1280,2772,120,200,20,2,Dual Sim,Yes,Yes
+255,Vivo Y400 5G,27999,4.55,"Dual Sim, VoLTE","Snapdragon 4 Gen2, Octa Core",Android v15,5G,Yes,No,No,2.2,8,256,6000,90,6.67,1080,2400,120,50,32,2,Dual Sim,Yes,No
+256,OnePlus Nord 3 5G,27999,4.15,"Dual Sim, VoLTE","Dimensity 9000, Octa Core",Android v13,5G,Yes,Yes,Yes,3.05,8,128,5000,80,6.74,1240,2772,120,50,16,3,Dual Sim,Yes,No
+257,Nothing Phone 4,80999,4.0,"Dual Sim, VoLTE, eSIM",Octa Core,Android v15,5G,Yes,Yes,No,1.8,12,256,6000,85,6.67,1260,2800,120,50,50,3,Dual Sim,Yes,Yes
+258,Vivo Y51 Pro 5G,30999,4.05,"Dual Sim, VoLTE","Dimensity 7360 Turbo, Octa Core",Memory Card Not Supported,5G,Yes,No,Yes,2.5,8,256,7200,44,6.75,720,1570,120,50,8,2,Dual Sim,Yes,No
+259,Vivo X200T,69999,4.25,"Dual Sim, VoLTE, eSIM","Dimensity 9400 Plus, Octa Core",Memory Card Not Supported,5G,Yes,Yes,Yes,3.63,12,512,6200,90,6.67,1260,2800,120,50,32,3,Dual Sim,Yes,Yes
+260,Poco M8 Plus 5G,13999,4.1,"Dual Sim, VoLTE","Snapdragon 6s Gen4, Octa Core","Memory Card (Hybrid), upto 2 TB",5G,Yes,No,Yes,1.8,6,128,7500,44,6.92,1080,2340,144,50,16,2,Dual Sim,Yes,No
+261,Realme 15 5G,27490,4.1,"Dual Sim, VoLTE","Dimensity 7300 Plus, Octa Core",Android v15,5G,Yes,No,No,1.8,8,128,7000,80,6.8,1280,2800,144,50,50,2,Dual Sim,Yes,No
+262,Realme GT 7T,32999,4.3,"Dual Sim, VoLTE, Vo","Dimensity 8400-MAX, Octa Core",Memory Card Not Supported,5G,Yes,Yes,Yes,3.25,12,256,7000,120,6.8,1280,2800,120,50,32,2,Dual Sim,Yes,No
+263,POCO C71,8999,4.0,"Dual Sim, VoLTE","Unisoc T7250, Octa Core","Memory Card Supported, upto 2 TB",4G,Yes,No,No,1.8,4,64,5200,15,6.88,720,1640,120,32,8,2,Dual Sim,Yes,No
+264,Samsung Galaxy S24 FE,45999,4.35,"Dual Sim, VoLTE, Vo, eSIM","Exynos 2400e, Deca Core",Memory Card Not Supported,5G,Yes,Yes,No,3.11,8,256,4700,25,6.7,1080,2340,120,50,10,3,Dual Sim,Yes,Yes
+265,Xiaomi Redmi 13 5G,19945,4.75,"Dual Sim, VoLTE","Snapdragon 4 Gen 2 AE, Octa Core","Memory Card (Hybrid), upto 1 TB",5G,Yes,No,Yes,2.3,8,128,5030,33,6.79,1080,2460,120,108,13,2,Dual Sim,Yes,No
+266,Motorola Edge 50 Ultra 5G,41990,4.35,"Dual Sim, VoLTE, Vo, eSIM","Snapdragon 8s Gen3, Octa Core",Android v14,5G,Yes,Yes,No,3.0,12,512,4500,125,6.7,1220,2712,144,64,50,3,Dual Sim,Yes,Yes
+267,Infinix Note 50,14990,4.5,"Dual Sim, VoLTE","Helio G100, Octa Core","Memory Card Supported, upto 2 TB",4G,Yes,Yes,Yes,2.2,8,256,5200,45,6.78,1080,2436,144,50,13,2,Dual Sim,Yes,No
+268,Samsung Galaxy S22 Plus 5G,101999,4.35,"Dual Sim, VoLTE, Vo","Snapdragon  8 Gen1, Octa Core",Android v12,5G,Yes,Yes,No,3.0,8,128,4500,45,6.6,1080,2340,120,50,10,3,Dual Sim,Yes,No
+269,Xiaomi Redmi A7 Pro 5G,13999,4.0,"Dual Sim, VoLTE","Unisoc T8300, Octa Core","Memory Card (Hybrid), upto 2 TB",5G,Yes,No,No,2.2,4,128,6300,15,6.9,720,1600,120,32,8,2,Dual Sim,Yes,No
+270,Nothing Phone Pro,47888,4.3,"Dual Sim, VoLTE, eSIM","Snapdragon 7 Gen 4, Octa Core",Memory Card Not Supported,5G,Yes,Yes,No,2.8,8,256,5400,50,6.83,1260,2800,144,50,32,3,Dual Sim,Yes,Yes
+271,Oppo Reno 15c 5G,44999,4.1,Dual Sim,"Snapdragon 6 Gen1, Octa Core",Android v16,5G,Yes,No,Yes,2.2,12,256,7000,80,6.57,1080,2372,120,50,50,3,Dual Sim,No,No
+272,Google Pixel 11 Pro,111999,4.05,"Dual Sim, VoLTE, Vo, eSIM",Tensor G6,Android v17,5G,Yes,Yes,No,1.8,16,256,5000,45,6.31,1280,2856,144,50,48,3,Dual Sim,Yes,Yes
+273,Vivo Y31 Pro 5G,25499,4.75,"Dual Sim, VoLTE","Dimensity 7300, Octa Core",Android v15,5G,Yes,No,Yes,1.8,8,256,6500,44,6.72,1080,2408,120,50,8,2,Dual Sim,Yes,No
+274,iQOO Z10R,26999,4.35,"Dual Sim, VoLTE, Vo","Dimensity 7400, Octa Core",Memory Card Not Supported,5G,Yes,No,No,2.6,12,256,5700,44,6.77,1080,2392,120,50,32,2,Dual Sim,Yes,No
+275,Poco F7 5G,37999,4.6,"Dual Sim, VoLTE","Snapdragon 8s Gen4, Octa Core",Memory Card Not Supported,5G,Yes,Yes,Yes,3.2,12,512,7550,90,6.83,1280,2772,120,50,20,2,Dual Sim,Yes,No
+276,iQOO Z10 Lite 5G,16999,4.6,"Dual Sim, VoLTE","Dimensity 6300, Octa Core",Android v15,5G,Yes,No,No,2.4,8,256,6000,15,6.74,720,1600,90,50,5,2,Dual Sim,Yes,No
+277,Xiaomi 15,67499,4.1,"Dual Sim, VoLTE, Vo","Snapdragon 8 Elite, Octa Core",Android v15,5G,Yes,Yes,Yes,4.32,12,512,5240,90,6.36,1200,2670,120,50,32,3,Dual Sim,Yes,No
+278,Samsung Galaxy M55s,19999,4.05,"Dual Sim, VoLTE","Snapdragon 7 Gen1, Octa Core","Memory Card (Hybrid), upto 1 TB",5G,Yes,Yes,No,2.4,8,128,5000,45,6.7,1080,2400,120,50,50,3,Dual Sim,Yes,No
+279,Xiaomi 17T Pro,119990,4.35,"Dual Sim, VoLTE, eSIM","Dimensity 9500, Octa Core",Android v16,5G,Yes,Yes,Yes,4.21,12,256,7000,100,6.83,1280,2772,144,50,32,3,Dual Sim,Yes,Yes
+280,Samsung Galaxy S27 5G,94990,4.3,"Dual Sim, VoLTE, Vo, eSIM","Exynos, Deca Core",Android v17,5G,Yes,Yes,No,1.8,12,256,4400,25,6.3,1080,2340,144,50,12,3,Dual Sim,Yes,Yes
+281,iQOO 15R,59999,4.35,"Dual Sim, VoLTE","Snapdragon 8 Gen5, Octa Core",Android v16,5G,Yes,Yes,Yes,3.8,12,512,7600,100,6.59,1260,2750,144,50,32,2,Dual Sim,Yes,No
+282,Poco C85 5G,14440,4.7,"Dual Sim, VoLTE","Dimensity 6300, Octa Core","Memory Card (Hybrid), upto 1 TB",5G,Yes,Yes,No,2.4,4,128,6000,33,6.9,720,1600,120,50,8,2,Dual Sim,Yes,No
+283,Xiaomi Redmi 15 5G,22499,4.6,"Dual Sim, VoLTE","Snapdragon 6s Gen3, Octa Core","Memory Card (Hybrid), upto 1 TB",5G,Yes,No,Yes,2.3,8,128,7000,33,6.9,1080,2340,144,50,8,2,Dual Sim,Yes,No
+284,OnePlus Ace 6 Ultra,44990,4.75,"Dual Sim, VoLTE, Vo","Dimensity 9500, Octa Core",Memory Card Not Supported,5G,Yes,Yes,Yes,4.21,12,256,8600,120,6.78,1272,2772,165,50,16,2,Dual Sim,Yes,No
+285,Vivo T4 Ultra,39999,4.5,"Dual Sim, VoLTE","Dimensity 9300 Plus, Octa Core",Memory Card Not Supported,5G,Yes,Yes,No,3.25,12,512,5500,90,6.67,1260,2800,120,50,32,3,Dual Sim,Yes,No
+286,OnePlus 13s,59999,4.4,"Dual Sim, VoLTE, Vo","Snapdragon 8 Elite, Octa Core",Memory Card Not Supported,5G,Yes,Yes,Yes,4.32,12,512,5850,80,6.32,1216,2640,120,50,32,2,Dual Sim,Yes,No
+287,Samsung Galaxy A56 5G,41829,4.15,"Dual Sim, VoLTE, eSIM","Exynos 1580, Octa Core",Android v15,5G,Yes,Yes,No,2.9,8,256,5000,45,6.7,1080,2340,120,50,12,3,Dual Sim,Yes,Yes
+288,Realme GT 7 Pro,54999,4.3,"Dual Sim, VoLTE","Snapdragon 8 Elite, Octa Core",Memory Card Not Supported,5G,Yes,Yes,Yes,4.32,16,512,5800,120,6.78,1264,2780,120,50,16,3,Dual Sim,Yes,No
+289,Google Pixel 9 Pro XL,89397,4.35,"Dual Sim, VoLTE, Vo","Tensor G4, Octa Core",Android v14,5G,Yes,Yes,No,3.1,16,256,5060,37,6.8,1344,2992,120,50,42,3,Dual Sim,Yes,No
+290,Vivo V40 Pro,43999,4.1,"Dual Sim, VoLTE","Dimensity 9200 Plus, Octa Core",Memory Card Not Supported,5G,Yes,No,No,3.35,8,256,5500,80,6.78,1260,2800,120,50,50,3,Dual Sim,Yes,No
+291,Realme 13x,12999,4.05,"Dual Sim, VoLTE","Dimensity 6020, Octa Core","Memory Card Supported, upto 2 TB",5G,Yes,No,No,2.2,6,128,5000,67,6.78,1080,2400,144,50,16,3,Dual Sim,Yes,No
+292,Xiaomi Redmi Note 13 5G,22999,4.5,"Dual Sim, VoLTE, Vo","Dimensity 6080, Octa Core","Memory Card (Hybrid), upto 1 TB",5G,Yes,No,Yes,2.4,6,128,5000,33,6.67,1080,2400,120,108,16,3,Dual Sim,Yes,No
+293,Motorola Moto G86 5G,28999,4.55,"Dual Sim, VoLTE","Dimensity 7300, Octa Core","Memory Card (Hybrid), upto 1 TB",5G,Yes,Yes,No,2.5,8,256,5200,30,6.67,1220,2712,120,50,32,2,Dual Sim,Yes,No
+294,Xiaomi Redmi 17 5G,19999,4.25,"Dual Sim, VoLTE","Snapdragon 6s Gen4, Octa Core","Memory Card (Hybrid), upto 1 TB",5G,Yes,No,Yes,1.8,6,128,7000,45,6.9,1080,2340,144,50,8,2,Dual Sim,Yes,No
+295,Nothing Phone 4a,40651,4.05,"Dual Sim, VoLTE","Snapdragon 7s Gen4, Octa Core",Android v16,5G,Yes,Yes,No,2.7,12,256,5400,50,6.78,1224,2720,120,50,32,3,Dual Sim,Yes,No
+296,itel Zeno 20 Max,6999,4.45,"Dual Sim, VoLTE","UNISOC T7100, Octa Core",Memory Card Supported,4G,Yes,No,No,1.8,4,128,5000,15,6.6,720,1612,90,13,5,2,Dual Sim,Yes,No
+297,Vivo X500 Ultra,89990,4.4,"Dual Sim, VoLTE, eSIM","Snapdragon 8 Gen 6 Pro, Octa Core",Memory Card Not Supported,5G,Yes,Yes,Yes,1.8,12,256,7500,120,6.89,1440,3168,120,200,100,3,Dual Sim,Yes,Yes
+298,Xiaomi Redmi K100 Pro Max,64999,4.65,"Dual Sim, VoLTE, Vo",Octa Core,Android v16,5G,Yes,Yes,Yes,1.8,12,256,8000,100,6.9,1200,2608,165,50,50,3,Dual Sim,Yes,No
+299,Samsung Galaxy M17 5G,18499,4.3,"Dual Sim, VoLTE","Exynos 1330, Octa Core","Memory Card (Hybrid), upto 2 TB",5G,Yes,Yes,No,2.4,8,128,5000,25,6.7,1080,2340,90,50,13,3,Dual Sim,Yes,No
+300,iQOO Z10 Turbo Plus,25999,4.25,"Dual Sim, VoLTE","Dimensity 9400 Plus, Octa Core",Android v15,5G,Yes,Yes,Yes,3.63,12,256,8000,80,6.78,1260,2800,144,50,16,2,Dual Sim,Yes,No
+301,Realme 15 Pro 5G,33490,4.45,"Dual Sim, VoLTE","Snapdragon 7 Gen4, Octa Core",Android v15,5G,Yes,No,No,2.8,12,256,7000,80,6.8,1280,2800,144,50,50,2,Dual Sim,Yes,No
+302,Realme Narzo 80 Lite 5G,15990,4.45,"Dual Sim, VoLTE","Dimensity 6300, Octa Core","Memory Card (Hybrid), upto 2 TB",5G,Yes,No,No,2.4,4,128,6000,15,6.67,720,1604,120,32,8,2,Dual Sim,Yes,No
+303,Vivo S30 Pro Mini,40990,4.65,"Dual Sim, VoLTE, Vo","Dimensity 9300 Plus, Octa Core",Memory Card Not Supported,5G,Yes,Yes,Yes,3.4,12,256,6500,90,6.31,1216,2640,120,50,50,3,Dual Sim,Yes,No
+304,Vivo Y19e,9999,4.25,"Dual Sim, VoLTE","Unisoc T7225, Octa Core",Memory Card Supported,4G,Yes,No,No,1.8,4,64,5500,15,6.74,720,1600,60,13,5,2,Dual Sim,Yes,No
+305,Samsung Galaxy F06 5G,13940,4.0,"Dual Sim, VoLTE","Dimensity 6300, Octa Core","Memory Card (Hybrid), upto 1 TB",5G,Yes,No,No,2.4,6,128,5000,25,6.7,720,1600,60,50,8,2,Dual Sim,Yes,No
+306,Xiaomi Redmi Note 14 Pro Plus,27499,4.15,"Dual Sim, VoLTE","Snapdragon 7s Gen3, Octa Core",Memory Card Not Supported,5G,Yes,No,Yes,2.5,8,256,6200,90,6.67,1220,2712,120,50,20,3,Dual Sim,Yes,No
+307,Vivo Y19s,8990,4.5,"Dual Sim, VoLTE","Unisoc T612, Octa Core",Memory Card Supported,4G,Yes,No,No,1.8,6,128,5500,15,6.68,720,1608,90,50,5,2,Dual Sim,Yes,No
+308,OnePlus Nord CE 5 Lite 5G,22990,4.05,"Dual Sim, VoLTE","Snapdragon 7 Gen2, Octa Core","Memory Card (Hybrid), upto 1 TB",5G,Yes,No,No,1.8,8,256,5000,80,6.78,1080,2400,120,50,32,3,Dual Sim,Yes,No
+309,Infinix Note 30 5G,15999,4.25,"Dual Sim, VoLTE","Dimensity 6080, Octa Core","Memory Card Supported, upto 2 TB",5G,Yes,Yes,No,2.4,8,256,5000,45,6.78,1080,2460,120,108,16,3,Dual Sim,Yes,No
+310,Honor Win Turbo,39990,4.65,"Dual Sim, VoLTE","Dimensity 8500, Octa Core",Android v16,5G,Yes,Yes,Yes,3.4,12,256,10000,80,6.79,1200,2640,120,50,16,2,Dual Sim,Yes,No
+311,Oppo F31 Pro 5G,29999,4.45,"Dual Sim, VoLTE","Dimensity 7300 Energy, Octa Core",Android v15,5G,Yes,No,No,2.5,12,256,7000,80,6.57,1080,2372,120,50,32,2,Dual Sim,Yes,No
+312,HMD Fuse,8990,4.35,"Dual Sim, VoLTE, eSIM","Snapdragon 4 Gen2, Octa Core","Memory Card (Hybrid), upto 1 TB",5G,Yes,Yes,No,2.2,6,128,5000,33,6.56,720,1612,90,108,50,2,Dual Sim,Yes,Yes
+313,Infinix GT 30 Pro 5G,32999,4.05,"Dual Sim, VoLTE","Dimensity 8350 Ultimate, Octa Core",Android v15,5G,Yes,Yes,Yes,3.35,12,256,5500,45,6.78,1224,2720,144,108,13,2,Dual Sim,Yes,No
+314,Asus ROG Phone 9 Pro,101990,4.4,"Dual Sim, VoLTE, eSIM","Snapdragon 8 Elite, Octa Core",Android v15,5G,Yes,Yes,No,4.32,16,512,5800,65,6.78,1080,2400,185,50,32,3,Dual Sim,Yes,Yes
+315,Xiaomi Redmi 12 5G,14499,4.6,"Dual Sim, VoLTE","Snapdragon 4 Gen2, Octa Core","Memory Card (Hybrid), upto 1 TB",5G,Yes,No,Yes,2.2,8,256,5000,18,6.79,1080,2460,90,50,8,2,Dual Sim,Yes,No
+316,Samsung Galaxy S23 5G,72999,4.2,"Dual Sim, VoLTE, Vo","Snapdragon 8 Gen 2, Octa Core",Android v13,5G,Yes,Yes,No,3.36,8,128,3900,25,6.1,1080,2340,120,50,12,3,Dual Sim,Yes,No
+317,Google Pixel 6,24999,4.55,"Dual Sim, VoLTE","Tensor , Octa Core",Android v12,5G,Yes,Yes,No,2.8,8,128,4614,30,6.4,1080,2400,90,50,8,2,Dual Sim,Yes,No
+318,Vivo Y21 5G,22999,4.05,"Dual Sim, VoLTE","Dimensity 6300, Octa Core",Memory Card Supported,5G,Yes,Yes,Yes,2.4,8,128,6500,44,6.74,720,1600,120,50,5,2,Dual Sim,Yes,No
+319,Poco X8 Pro 5G,37999,4.25,"Dual Sim, VoLTE","Dimensity 8500 Ultra, Octa Core",Android v16,5G,Yes,No,Yes,3.4,12,256,6500,100,6.59,2756,1268,120,50,20,2,Dual Sim,Yes,No
+320,OPPO K14x 5G,15494,4.05,"Dual Sim, VoLTE","Dimensity 6300, Octa Core",Memory Card (Hybrid),5G,Yes,No,No,2.4,4,64,6500,45,6.75,720,1570,120,50,5,2,Dual Sim,Yes,No
+321,Honor X80 Pro Max,34990,4.25,"Dual Sim, VoLTE",Octa Core,Android v16,5G,Yes,No,Yes,1.8,8,128,11000,66,6.8,1224,2700,120,50,32,2,Dual Sim,Yes,No
+322,Oppo Reno 15 Pro Mini,64999,4.35,"Dual Sim, VoLTE","Dimensity 8450, Octa Core",Android v16,5G,Yes,No,Yes,3.25,12,512,6200,80,6.32,1216,2640,120,200,50,3,Dual Sim,Yes,No
+323,Vivo V70e,35990,4.7,"Dual Sim, VoLTE",Octa Core,Memory Card Not Supported,5G,Yes,Yes,Yes,1.8,8,256,6500,90,6.59,1080,2392,144,50,50,3,Dual Sim,Yes,No
+324,Lava Agni 4 5G,27999,4.55,"Dual Sim, VoLTE, Vo","Dimensity 8350, Octa Core",Memory Card Not Supported,5G,Yes,No,No,3.35,8,256,5000,66,6.67,1220,2712,120,50,50,2,Dual Sim,Yes,No
+325,Xiaomi 18 Pro Max,89990,4.25,"Dual Sim, VoLTE, Vo","Snapdragon 8 Elite Gen 6 Pro (2nm), Octa Core",Android v17,5G,Yes,Yes,Yes,1.8,12,512,8500,120,6.9,1200,2608,60,200,50,3,Dual Sim,Yes,No
+326,Oppo K13 Turbo,31599,4.45,"Dual Sim, VoLTE","Dimensity 8450, Octa Core",Memory Card Not Supported,5G,Yes,No,Yes,3.25,8,256,7000,80,6.8,1280,2800,120,50,16,2,Dual Sim,Yes,No
+327,Realme Neo 7 Turbo,26990,4.15,"Dual Sim, VoLTE, Vo","Dimensity 9400e, Octa Core",Android v15,5G,Yes,Yes,Yes,1.8,16,256,7200,100,6.8,1280,2800,144,50,16,2,Dual Sim,Yes,No
+328,Vivo Y20 5G,11999,4.15,"Dual Sim, VoLTE","Dimensity 6400, Octa Core","Memory Card Supported, upto 2 TB",5G,Yes,No,No,2.4,4,128,5700,20,6.74,720,1600,90,50,8,2,Dual Sim,Yes,No
+329,Infinix Note 40X 5G,14999,4.2,"Dual Sim, VoLTE","Dimensity 6300, Octa Core","Memory Card Supported, upto 1 TB",5G,Yes,Yes,No,2.4,8,256,5000,18,6.78,1080,2406,120,108,8,3,Dual Sim,Yes,No
+330,Oppo F27 Pro Plus 5G,34999,4.65,"Dual Sim, VoLTE","Dimensity 7050, Octa Core",Android v14,5G,Yes,No,No,2.6,8,256,5000,67,6.7,1080,2412,120,64,8,2,Dual Sim,Yes,No
+331,Nubia Z60 Ultra,52990,4.6,"Dual Sim, VoLTE","Snapdragon 8 Gen3, Octa Core",Android v14,5G,Yes,Yes,Yes,3.3,8,256,6000,80,6.8,1116,2480,120,64,16,3,Dual Sim,Yes,No
+332,Poco M6 Pro 5G,12999,4.6,"Dual Sim, VoLTE","Snapdragon 4 Gen2, Octa Core","Memory Card (Hybrid), upto 1 TB",5G,Yes,No,Yes,2.2,6,128,5000,18,6.79,1080,2460,90,50,8,2,Dual Sim,Yes,No
+333,Realme GT 2 Pro 5G,26990,4.7,"Dual Sim, VoLTE","Snapdragon 8 Gen1, Octa Core",Android v12,5G,Yes,Yes,No,3.0,12,256,5000,65,6.7,1440,3216,120,50,32,3,Dual Sim,Yes,No
+334,OnePlus Turbo 6X,25999,4.7,"Dual Sim, VoLTE","Dimensity 7360 Super, Octa Core",Memory Card Not Supported,5G,Yes,Yes,Yes,2.5,8,128,7000,45,6.72,1080,2400,144,50,8,2,Dual Sim,Yes,No
+335,RedMagic 11S Pro Plus,87990,4.5,Dual Sim,"Snapdragon 8 Elite Gen 5, Octa Core",Android v16,5G,Yes,Yes,Yes,4.6,12,256,7500,120,6.85,1216,2688,144,50,16,2,Dual Sim,No,No
+336,Samsung Galaxy A77 5G,44999,4.15,"Dual Sim, VoLTE","Exynos 2400, Octa Core","Memory Card (Hybrid), upto 1 TB",5G,Yes,Yes,No,1.8,8,128,5000,25,6.7,1080,2400,120,50,50,3,Dual Sim,Yes,No
+337,Poco F8 Ultra,64990,4.3,"Dual Sim, VoLTE","Snapdragon 8 Elite Gen 5, Octa Core",Memory Card Not Supported,5G,Yes,Yes,Yes,4.6,12,256,6500,100,6.9,1200,2608,120,50,32,3,Dual Sim,Yes,No
+338,Xiaomi Redmi 16,15990,4.05,"Dual Sim, VoLTE","Snapdragon 6s Gen4, Octa Core",Memory Card (Hybrid),5G,Yes,No,Yes,1.8,6,128,7500,33,6.9,1080,2340,144,50,16,2,Dual Sim,Yes,No
+339,Oppo A5,16499,4.15,"Dual Sim, VoLTE","Dimensity 6300, Octa Core","Memory Card (Hybrid), upto 2 TB",5G,Yes,Yes,No,2.4,6,128,6000,45,6.67,720,1604,120,50,8,2,Dual Sim,Yes,No
+340,Samsung Galaxy S25 Edge,71999,4.1,"Dual Sim, VoLTE, Vo, eSIM","Snapdragon 8Elite, Octa Core",Android v15,5G,Yes,Yes,No,4.47,12,512,3900,25,6.7,1440,3120,120,200,12,2,Dual Sim,Yes,Yes
+341,iQOO Z10 5G,26999,4.3,"Dual Sim, VoLTE","Snapdragon 7s Gen3, Octa Core",Memory Card Not Supported,5G,Yes,No,Yes,2.5,8,256,7300,90,6.77,1080,2392,120,50,32,2,Dual Sim,Yes,No
+342,Vivo Y29s 5G,15990,4.35,"Dual Sim, VoLTE","Dimensity 6300, Octa Core","Memory Card Supported, upto 2 TB",5G,Yes,No,No,2.4,8,256,5500,15,6.74,720,1600,90,50,5,2,Dual Sim,Yes,No
+343,Samsung Galaxy M06 5G,12649,4.0,"Dual Sim, VoLTE","Dimensity 6300, Octa Core","Memory Card (Hybrid), upto 1.5 TB",5G,Yes,No,No,2.4,4,128,5000,25,6.74,720,1600,90,50,8,2,Dual Sim,Yes,No
+344,Xiaomi Redmi Note 14 Pro,22499,4.35,"Dual Sim, VoLTE","Dimensity 7300 Ultra, Octa Core",Android v14,5G,Yes,No,Yes,2.5,8,256,5500,45,6.67,1220,2712,120,50,20,3,Dual Sim,Yes,No
+345,Vivo Y03t,6499,4.55,"Dual Sim, VoLTE","Unisoc T612, Octa Core",Memory Card Supported,4G,Yes,No,No,1.8,4,64,5000,15,6.56,720,1612,90,13,5,2,Dual Sim,Yes,No
+346,Motorola Moto G43 5G,9990,4.45,"Dual Sim, VoLTE","Dimensity 6300, Octa Core","Memory Card (Hybrid), upto 1 TB",5G,Yes,No,No,2.4,4,128,5000,10,6.56,720,1600,90,50,8,2,Dual Sim,Yes,No
+347,Samsung Galaxy S24 Plus,59999,4.15,"Dual Sim, VoLTE, Vo, eSIM","Exynos 2400, Deca Core",Android v14,5G,Yes,Yes,No,3.2,12,256,4900,45,6.7,1440,3120,120,50,12,3,Dual Sim,Yes,Yes
+348,Infinix Smart 8,7299,4.55,"Dual Sim, VoLTE","Helio G36, Octa Core","Memory Card Supported, upto 2 TB",4G,Yes,No,No,2.2,4,64,5000,10,6.6,720,1612,90,50,8,2,Dual Sim,Yes,No
+349,Poco X6 Pro 5G,26999,4.5,"Dual Sim, VoLTE","Dimensity 8300 Ultra, Octa Core",Android v14,5G,Yes,Yes,Yes,3.35,8,256,5000,67,6.67,1220,2712,120,64,16,3,Dual Sim,Yes,No
+350,Samsung Galaxy S24 5G,59199,4.25,"Dual Sim, VoLTE, Vo, eSIM","Exynos 2400, Deca Core",Android v14,5G,Yes,Yes,No,3.2,8,256,4000,25,6.2,1080,2340,120,50,12,3,Dual Sim,Yes,Yes
+351,Honor 90 Lite,24990,4.35,"Dual Sim, VoLTE","Dimensity 6020, Octa Core",Android v13,5G,Yes,No,No,2.2,8,256,4500,35,6.7,1080,2388,90,100,16,3,Dual Sim,Yes,No
+352,Nokia X200,24999,4.7,"Dual Sim, VoLTE","Snapdragon 6 Gen 4, Octa Core","Memory Card Supported, upto 1 TB",5G,Yes,Yes,No,2.2,8,256,6000,33,6.7,1080,2400,120,50,32,3,Dual Sim,Yes,No
+353,Realme GT Neo 6 SE,19990,4.45,"Dual Sim, VoLTE, Vo","Snapdragon 7+ Gen3, Octa Core",Android v14,5G,Yes,Yes,Yes,2.8,8,256,5500,100,6.78,1264,2780,120,50,32,2,Dual Sim,Yes,No
+354,Xiaomi Redmi Note 12 5G,14999,3.9,"Dual Sim, VoLTE","Snapdragon 4 Gen 1, Octa Core","Memory Card (Hybrid), upto 1 TB",5G,Yes,No,Yes,2.0,4,128,5000,33,6.67,1080,2400,120,48,13,3,Dual Sim,Yes,No
+355,Ai+ Nova 2 Neo,11999,4.75,"Dual Sim, VoLTE",Octa Core,"Memory Card Supported, upto 1 TB",5G,Yes,No,No,1.8,6,128,6000,18,6.75,720,1600,120,48,8,2,Dual Sim,Yes,No
+356,Realme GT 9 Pro,79990,4.4,"Dual Sim, VoLTE","Snapdragon 8 Elite Gen 6, Octa Core",Memory Card Not Supported,5G,Yes,Yes,Yes,1.8,12,256,7000,120,6.79,1440,3136,144,200,32,3,Dual Sim,Yes,No
+357,Realme 16 Pro 5G,39899,4.2,"Dual Sim, VoLTE","Dimensity 7300 Max, Octa Core",Memory Card Not Supported,5G,Yes,No,No,1.8,8,256,7000,80,6.78,1272,2772,144,200,50,2,Dual Sim,Yes,No
+358,Oppo Reno 15F,39999,4.5,Dual Sim,"Snapdragon 6 Gen1, Octa Core",Memory Card Supported,5G,Yes,Yes,No,2.2,8,128,7000,80,6.57,1080,2372,120,50,50,3,Dual Sim,No,No
+359,Samsung Galaxy F17 5G,21999,4.35,"Dual Sim, VoLTE","Exynos 1330, Octa Core","Memory Card (Hybrid), upto 2 TB",5G,Yes,Yes,No,2.4,8,128,5000,25,6.7,1080,2340,90,50,13,3,Dual Sim,Yes,No
+360,Honor Power 2,34990,4.15,"Dual Sim, VoLTE","Dimensity 8500, Octa Core",Android v16,5G,Yes,Yes,Yes,3.4,12,256,10080,80,6.79,1200,2640,120,50,16,2,Dual Sim,Yes,No
+361,Vivo X300,85999,4.6,"Dual Sim, VoLTE, eSIM","Dimensity 9500, Octa Core",Memory Card Not Supported,5G,Yes,Yes,Yes,4.21,16,512,6040,90,6.31,1216,2640,120,200,50,3,Dual Sim,Yes,Yes
+362,Vivo S50 Pro Mini,48990,4.45,"Dual Sim, VoLTE, Vo","Snapdragon 8 Gen5, Octa Core",Memory Card Not Supported,5G,Yes,Yes,Yes,3.84,12,256,6500,90,6.31,1216,2640,120,50,50,3,Dual Sim,Yes,No
+363,Samsung Galaxy A07 4G,10190,4.0,Dual Sim,"Helio G99, Octa Core",Memory Card Supported,4G,Yes,No,No,2.2,4,64,5000,25,6.7,720,1600,90,50,8,2,Dual Sim,No,No
+364,Samsung Galaxy M36 5G,24999,4.0,"Dual Sim, VoLTE","Exynos 1380, Octa Core",Memory Card (Hybrid),5G,Yes,No,No,2.4,8,256,5000,25,6.7,1080,2340,120,50,13,3,Dual Sim,Yes,No
+365,Realme 14T 5G,17999,4.1,"Dual Sim, VoLTE","Dimensity 6300, Octa Core","Memory Card (Hybrid), upto 2 TB",5G,Yes,No,No,2.4,8,128,6000,45,6.67,1080,2400,120,50,16,2,Dual Sim,Yes,No
+366,Samsung Galaxy A26,27999,4.55,"Dual Sim, VoLTE","Exynos 1380, Octa Core","Memory Card (Hybrid), upto 2 TB",5G,Yes,Yes,No,2.4,8,256,5000,25,6.7,1080,2340,120,50,13,3,Dual Sim,Yes,No
+367,Realme 14 Pro Plus 5G,29999,4.05,"Dual Sim, VoLTE","Snapdragon 7s Gen3, Octa Core",Memory Card Not Supported,5G,Yes,No,No,2.5,8,128,6000,80,6.83,1272,2800,120,50,32,3,Dual Sim,Yes,No
+368,Vivo Y29 5G,15499,4.35,"Dual Sim, VoLTE","Dimensity 6300, Octa Core","Memory Card (Hybrid), upto 1 TB",5G,Yes,No,No,2.4,6,128,5500,44,6.68,720,1608,120,50,8,2,Dual Sim,Yes,No
+369,Vivo Y200 Plus 5G,12990,4.65,"Dual Sim, VoLTE","Snapdragon 4 Gen2, Octa Core",Android v14,5G,Yes,No,No,2.2,8,256,6000,44,6.68,720,1608,120,50,5,2,Dual Sim,Yes,No
+370,Vivo Y200t,12990,4.3,"Dual Sim, VoLTE","Snapdragon 6 Gen1, Octa Core",Memory Card Supported,5G,Yes,No,Yes,2.2,8,128,6000,44,6.72,1080,2408,120,50,8,2,Dual Sim,Yes,No
+371,Xiaomi Redmi K90,35990,4.25,"Dual Sim, VoLTE","Snapdragon 8 Elite, Octa Core",Android v16,5G,Yes,Yes,Yes,4.32,12,256,7100,100,6.59,1156,2510,120,50,20,3,Dual Sim,Yes,No
+372,Vivo V29e,26999,4.6,"Dual Sim, VoLTE","Snapdragon 695, Octa Core",Memory Card (Hybrid),5G,Yes,Yes,No,2.2,8,128,5000,44,6.78,1080,2400,120,64,50,2,Dual Sim,Yes,No
+373,Samsung Galaxy A54 5G,41999,4.55,"Dual Sim, VoLTE","Exynos 1380, Octa Core","Memory Card (Hybrid), upto 1 TB",5G,Yes,Yes,No,2.4,8,128,5000,25,6.4,1080,2340,120,50,32,3,Dual Sim,Yes,No
+374,OnePlus 11 5G,37900,4.5,"Dual Sim, VoLTE","Snapdragon 8 Gen2, Octa Core",Memory Card Not Supported,5G,Yes,Yes,No,3.2,8,128,5000,100,6.7,1440,3216,120,50,16,3,Dual Sim,Yes,No
+375,Honor X80 GT,30990,4.45,"Dual Sim, VoLTE",Octa Core,Android v16,5G,Yes,Yes,Yes,1.8,8,256,13080,80,6.79,1224,2700,120,50,16,2,Dual Sim,Yes,No
+376,Honor Robot Phone,99990,4.7,"Dual Sim, VoLTE",Octa Core,Android v16,5G,Yes,Yes,Yes,1.8,12,512,7000,120,6.71,1256,2808,120,200,50,2,Dual Sim,Yes,No
+377,Oppo A6 Pro 5G,28999,4.6,Dual Sim,"Dimensity 6300, Octa Core",Memory Card (Hybrid),5G,Yes,No,No,2.4,8,256,7000,80,6.75,720,1570,120,50,16,2,Dual Sim,No,No
+378,Lava Agni 5,27999,4.6,"Dual Sim, VoLTE, Vo",Octa Core,Memory Card Not Supported,5G,Yes,No,No,1.8,8,256,7000,80,6.78,1220,2712,144,50,50,3,Dual Sim,Yes,No
+379,Realme GT 8 Pro Dream Edition,79999,4.65,"Dual Sim, VoLTE","Snapdragon 8 Elite Gen 5, Octa Core",Memory Card Not Supported,5G,Yes,Yes,Yes,4.6,16,512,7000,120,6.79,1440,3136,144,200,32,3,Dual Sim,Yes,No
+380,Realme P4 Pro 5G,30998,4.05,"Dual Sim, VoLTE","Snapdragon 7 Gen 4, Octa Core",Android v15,5G,Yes,No,Yes,1.8,8,256,7000,80,6.8,1280,2800,144,50,50,2,Dual Sim,Yes,No
+381,Vivo V60 5G,40999,4.15,"Dual Sim, VoLTE","Snapdragon 7 Gen4, Octa Core",Memory Card Not Supported,5G,Yes,Yes,Yes,2.8,12,256,6500,90,6.77,1080,2392,120,50,50,3,Dual Sim,Yes,No
+382,Realme Narzo 90 Pro 5G,21990,4.2,"Dual Sim, VoLTE",Octa Core,Android v16,5G,Yes,No,No,1.8,8,128,6500,100,6.78,1080,2392,120,50,32,3,Dual Sim,Yes,No
+383,Samsung Galaxy A36 5G,37499,4.7,"Dual Sim, VoLTE","Snapdragon 6 Gen3, Octa Core",Android v15,5G,Yes,Yes,No,2.4,12,256,5000,45,6.7,1080,2340,120,50,12,3,Dual Sim,Yes,No
+384,Honor 400 Lite,34990,4.2,"Dual Sim, VoLTE, eSIM","Dimensity 7025 Ultra, Octa Core",Android v15,5G,Yes,Yes,No,2.5,8,256,5230,35,6.7,1080,2412,120,108,16,2,Dual Sim,Yes,Yes
+385,Motorola Edge 50 Pro,29999,4.4,"Dual Sim, VoLTE, Vo","Snapdragon 7 Gen3, Octa Core",Android v14,5G,Yes,Yes,No,2.63,12,256,4500,125,6.7,1220,2712,144,50,50,3,Dual Sim,Yes,No
+386,Nubia Neo 2,18990,4.75,"Dual Sim, VoLTE","Unisoc T820, Octa Core",Android v13,5G,Yes,Yes,No,2.7,8,256,6000,33,6.72,1080,2400,120,50,16,2,Dual Sim,Yes,No
+387,Realme Note 50,5499,4.05,"Dual Sim, VoLTE","Unisoc T612, Octa Core",Memory Card Supported,4G,Yes,No,No,1.8,4,64,5000,10,6.74,720,1600,90,13,5,2,Dual Sim,Yes,No
+388,Xiaomi Redmi 14 5G,14999,4.75,"Dual Sim, VoLTE","Snapdragon 4s Gen2, Octa Core","Memory Card (Hybrid), upto 1 TB",5G,Yes,No,Yes,1.8,8,128,5000,44,6.82,1080,2460,120,108,16,2,Dual Sim,Yes,No
+389,Motorola Moto G54 5G,21999,4.5,"Dual Sim, VoLTE","Dimensity 7020, Octa Core","Memory Card (Hybrid), upto 1 TB",5G,Yes,No,No,2.2,12,256,6000,33,6.5,1080,2400,120,50,16,2,Dual Sim,Yes,No
+390,Vivo X500 Pro,119990,4.45,"Dual Sim, VoLTE","Dimensity 9600, Octa Core",Memory Card Not Supported,5G,Yes,Yes,Yes,1.8,16,512,7500,100,6.83,1440,3200,120,64,50,3,Dual Sim,Yes,No
+391,Realme 16T 5G,27490,4.0,"Dual Sim, VoLTE","Dimensity 6300, Octa Core","Memory Card (Hybrid), upto 2 TB",5G,Yes,No,No,2.4,8,128,8000,45,6.8,720,1570,144,50,16,2,Dual Sim,Yes,No
+392,Vivo T4 Lite 5G,14999,4.0,"Dual Sim, VoLTE","Dimensity 6300, Octa Core","Memory Card Supported, upto 2 TB",5G,Yes,No,No,2.4,4,64,6000,15,6.74,720,1600,90,50,5,2,Dual Sim,Yes,No
+393,Lava Shark 2 5G,11999,4.6,"Dual Sim, VoLTE","Unisoc T8200, Octa Core","Memory Card Supported, upto 1 TB",5G,Yes,No,No,1.8,4,64,6000,18,6.75,720,1600,120,13,5,2,Dual Sim,Yes,No
+394,Infinix GT 30 5G,23999,4.1,"Dual Sim, VoLTE","Dimensity 7400, Octa Core",Android v15,5G,Yes,No,Yes,2.6,8,256,5500,45,6.78,1224,2720,144,64,13,2,Dual Sim,Yes,No
+395,Acer Super ZX 5G,15999,4.45,"Dual Sim, VoLTE","Dimensity 6300, Octa Core",Android v15,5G,Yes,No,No,2.4,6,128,5000,33,6.8,1080,2400,120,64,13,3,Dual Sim,Yes,No
+396,Realme GT 10000 mAh,34990,4.25,"Dual Sim, VoLTE, Vo",Octa Core,Memory Card Not Supported,5G,Yes,Yes,Yes,1.8,8,256,10000,320,6.8,1264,2780,144,50,32,2,Dual Sim,Yes,No
+397,Samsung Galaxy F57 5G,29990,4.7,"Dual Sim, VoLTE",Octa Core,Android v15,5G,Yes,Yes,No,1.8,8,128,5000,65,6.74,1080,2400,120,50,50,3,Dual Sim,Yes,No
+398,iQOO Z10x 5G,20499,4.4,"Dual Sim, VoLTE","Dimensity 7300, Octa Core",Android v15,5G,Yes,No,Yes,2.5,8,256,6500,44,6.72,1080,2408,120,50,8,2,Dual Sim,Yes,No
+399,Realme Narzo 80x 5G,13999,4.35,"Dual Sim, VoLTE","Dimensity 6400, Octa Core",Memory Card (Hybrid),5G,Yes,No,No,2.5,6,128,6000,45,6.72,1080,2400,120,50,8,2,Dual Sim,Yes,No
+400,Motorola Moto G95 5G,22990,4.5,"Dual Sim, VoLTE","Snapdragon 6 Gen4, Octa Core",Memory Card Not Supported,5G,Yes,No,No,2.3,8,128,5600,33,6.74,1080,2400,120,50,32,2,Dual Sim,Yes,No
+401,OPPO Reno 13 Pro 5G,42000,4.15,"Dual Sim, VoLTE","Dimensity 8350, Octa Core",Android v15,5G,Yes,Yes,Yes,3.35,12,256,5800,80,6.83,1272,2800,120,50,50,3,Dual Sim,Yes,No
+402,Xiaomi Redmi Note 14,23999,4.0,"Dual Sim, VoLTE","Dimensity 7025 Ultra, Octa Core","Memory Card (Hybrid), upto 1 TB",5G,Yes,No,Yes,2.5,8,256,5110,45,6.67,1080,2400,120,50,20,3,Dual Sim,Yes,No
+403,itel S25 Ultra,17990,4.2,"Dual Sim, VoLTE","Unisoc T620, Octa Core",Android v14,4G,Yes,Yes,Yes,2.2,8,128,5000,18,6.78,1080,2436,120,50,32,2,Dual Sim,Yes,No
+404,Samsung Galaxy A06s,9999,4.3,"Dual Sim, VoLTE",Octa Core,"Memory Card Supported, upto 1 TB",5G,Yes,No,No,1.8,4,128,5000,25,6.7,720,1600,90,50,8,2,Dual Sim,Yes,No
+405,Realme GT 8,52990,4.45,"Dual Sim, VoLTE, Vo","Snapdragon 8 Elite, Octa Core",Memory Card Not Supported,5G,Yes,Yes,Yes,4.32,12,256,7000,100,6.79,1440,3136,144,50,16,3,Dual Sim,Yes,No
+406,Huawei Pura 80 Ultra,118990,4.3,"Dual Sim, VoLTE","Kirin 9020, Octa Core",HarmonyOS v5.1,5G,Yes,Yes,Yes,2.5,16,512,5700,100,6.8,1276,2848,120,50,13,3,Dual Sim,Yes,No
+407,Samsung Galaxy S23 FE 5G,49749,4.55,"Dual Sim, VoLTE, Vo","Exynos 2200, Octa Core",Memory Card Not Supported,5G,Yes,Yes,No,2.8,8,128,4500,25,6.4,1080,2340,120,50,10,3,Dual Sim,Yes,No
+408,Tesla Pi Phone,69999,4.2,"Dual Sim, VoLTE",Octa Core,Memory Card Not Supported,5G,Yes,Yes,No,1.8,16,512,5000,120,6.73,1080,2448,165,50,32,3,Dual Sim,Yes,No
+409,OnePlus Nord 2T 5G,28990,4.5,"Dual Sim, VoLTE","Dimensity 1300, Octa Core",Android v12,5G,Yes,Yes,No,3.0,8,128,4500,80,6.43,1080,2400,90,50,32,3,Dual Sim,Yes,No
+410,Samsung Galaxy A82 5G,39990,4.35,"Dual Sim, VoLTE","Snapdragon 855+, Octa Core","Memory Card Supported, upto 1 TB",5G,Yes,Yes,No,2.96,6,128,4500,25,6.71,1440,3200,120,64,10,3,Dual Sim,Yes,No
+411,Poco X9 Pro Max,44999,4.25,"Dual Sim, VoLTE",Octa Core,Android v17,5G,Yes,No,Yes,1.8,12,256,10000,120,6.83,1280,2772,144,200,32,2,Dual Sim,Yes,No
+412,Vivo T5 4G,19990,4.35,"Dual Sim, VoLTE","Snapdragon 6s Gen2, Octa Core",Android v16,5G,Yes,Yes,Yes,2.9,8,256,7200,44,6.75,720,1570,120,50,32,2,Dual Sim,Yes,No
+413,Vivo X500 Pro Max,139990,4.75,"Dual Sim, VoLTE","Dimensity 9600 Pro, Octa Core",Memory Card Not Supported,5G,Yes,Yes,Yes,1.8,16,512,8000,100,6.85,1260,2800,120,200,50,3,Dual Sim,Yes,No
+414,OPPO F33 Pro 5G,35990,4.45,"Dual Sim, VoLTE","Dimensity 6360 MAX, Octa Core",Memory Card (Hybrid),5G,Yes,No,Yes,2.4,8,256,7000,80,6.57,1080,2372,120,50,50,2,Dual Sim,Yes,No
+415,Poco X8 Pro Iron Man Edition,39999,4.4,"Dual Sim, VoLTE","Dimensity 8500 Ultra, Octa Core",Android v16,5G,Yes,No,Yes,3.4,12,256,6500,100,6.59,2756,1268,120,50,20,2,Dual Sim,Yes,No
+416,Oppo A6s 5G,20999,4.45,Dual Sim,"Dimensity 6300, Octa Core",Memory Card (Hybrid),5G,Yes,No,No,2.4,4,128,6500,45,6.75,720,1570,120,50,5,2,Dual Sim,No,No
+417,Xiaomi 18 Ultra,119990,4.55,"Dual Sim, VoLTE, Vo, eSIM","Snapdragon 8 Elite Gen 6, Octa Core",Memory Card Not Supported,5G,Yes,Yes,Yes,1.8,16,512,7000,100,6.9,1200,2608,120,200,50,3,Dual Sim,Yes,Yes
+418,Samsung Galaxy S26 Plus,94999,4.55,"Dual Sim, VoLTE, Vo, eSIM","Exynos 2600, Deca Core",Android v16,5G,Yes,Yes,No,3.8,12,256,4900,45,6.7,1440,3120,120,50,12,3,Dual Sim,Yes,Yes
+419,Xiaomi Redmi Note 17 5G,34990,4.0,"Dual Sim, VoLTE",Octa Core,"Memory Card (Hybrid), upto 1 TB",5G,Yes,Yes,Yes,1.8,8,128,7000,55,6.77,1080,2392,144,200,32,2,Dual Sim,Yes,No
+420,Oppo A6 5G,25999,4.5,Dual Sim,"Dimensity 6300, Octa Core",Memory Card Supported,5G,Yes,Yes,No,2.4,6,256,7000,45,6.75,720,1570,120,50,8,2,Dual Sim,No,No
+421,Samsung Galaxy S25 FE,65999,4.75,"Dual Sim, VoLTE, Vo, eSIM","Exynos 2400, Deca Core",Memory Card Not Supported,5G,Yes,Yes,No,3.2,8,512,4900,45,6.7,1080,2340,120,50,12,3,Dual Sim,Yes,Yes
+422,Vivo Y500 Pro 5G,29990,4.3,"Dual Sim, VoLTE","Dimensity 7400, Octa Core",Android v16,5G,Yes,Yes,Yes,2.6,8,128,7000,90,6.67,1260,2800,120,200,32,2,Dual Sim,Yes,No
+423,Alcatel V3 Pro,14769,4.2,"Dual Sim, VoLTE","Dimensity 6300, Octa Core","Memory Card (Hybrid), upto 2 TB",5G,Yes,Yes,No,2.4,8,256,5200,18,6.67,720,1600,120,50,8,2,Dual Sim,Yes,No
+424,Infinix Note 60,19990,4.4,"Dual Sim, VoLTE","Dimensity 7400, Octa Core","Memory Card Supported, upto 2 TB",5G,Yes,Yes,Yes,2.6,8,128,6500,45,6.78,1208,2644,144,50,13,2,Dual Sim,Yes,No
+425,Nubia Red Magic 10 Air,40999,4.2,"Dual Sim, VoLTE","Snapdragon 8 Gen3, Octa Core",Android v15,5G,Yes,Yes,Yes,3.3,12,256,6000,80,6.8,1116,2480,120,50,16,2,Dual Sim,Yes,No
+426,Nothing Phone 3a Pro,34999,4.15,"Dual Sim, VoLTE","Snapdragon 7s Gen 3, Octa Core",Memory Card Not Supported,5G,Yes,Yes,No,2.5,12,256,5000,50,6.77,1080,2392,120,50,50,3,Dual Sim,Yes,No
+427,Samsung Galaxy A06 5G,12835,4.0,"Dual Sim, VoLTE","Dimensity 6300, Octa Core","Memory Card Supported, upto 1 TB",5G,Yes,No,No,2.4,4,128,5000,25,6.7,720,1600,90,50,8,2,Dual Sim,Yes,No
+428,Tecno Pop 9 5G,10999,4.65,"Dual Sim, VoLTE","Dimensity 6300, Octa Core","Memory Card Supported, upto 1 TB",5G,Yes,Yes,Yes,2.4,8,128,5000,18,6.67,720,1612,120,48,8,2,Dual Sim,Yes,No
+429,Realme 14x,15999,4.1,"Dual Sim, VoLTE","Dimensity 6300, Octa Core",Memory Card (Hybrid),5G,Yes,No,No,2.4,8,128,6000,45,6.67,720,1604,120,50,8,2,Dual Sim,Yes,No
+430,Vivo X200 Pro Mini,55990,4.35,"Dual Sim, VoLTE, eSIM","Dimensity 9400, Octa Core",Memory Card Not Supported,5G,Yes,Yes,Yes,3.63,12,256,5700,90,6.31,1216,2640,120,50,32,3,Dual Sim,Yes,Yes
+431,Realme Narzo 70x 5G,11999,4.25,"Dual Sim, VoLTE","Dimensity 6100 Plus, Octa Core","Memory Card (Hybrid), upto 2 TB",5G,Yes,No,No,2.2,4,128,5000,45,6.72,1080,2400,120,50,8,2,Dual Sim,Yes,No
+432,OPPO Reno 11,36999,4.7,"Dual Sim, VoLTE","Dimensity 7050, Octa Core","Memory Card (Hybrid), upto 2 TB",5G,Yes,Yes,Yes,2.6,8,128,5000,67,6.7,1080,2412,120,50,32,3,Dual Sim,Yes,No
+433,iQOO 12 5G,64999,4.55,"Dual Sim, VoLTE","Snapdragon 8 Gen3, Octa Core",Android v14,5G,Yes,Yes,Yes,3.3,16,512,5000,120,6.78,1260,2800,144,64,16,3,Dual Sim,Yes,No
+434,Lava O1,6999,4.1,"Dual Sim, VoLTE","Unisoc T606, Octa Core","Memory Card (Hybrid), upto 256 GB",4G,Yes,No,No,2.0,4,64,5000,18,6.56,1600,720,90,13,5,2,Dual Sim,Yes,No
+435,Realme Narzo 100 Lite 5G,17499,4.75,"Dual Sim, VoLTE","Dimensity 6300, Octa Core","Memory Card (Hybrid), upto 2 TB",5G,Yes,No,No,2.4,6,128,7000,15,6.8,720,1570,144,13,5,2,Dual Sim,Yes,No
+436,Huawei Pura 90 Pro Max,99900,4.0,eSIM,Kirin 9030S,HarmonyOS v6.1,5G,Yes,Yes,Yes,1.8,12,256,6000,100,6.9,1308,2880,120,200,13,3,Single sim,No,Yes
+437,Ai+ Pulse 2,10400,4.0,"Dual Sim, VoLTE","Unisoc T7250, Octa Core","Memory Card Supported, upto 1 TB",4G,Yes,No,No,1.8,4,64,6000,10,6.75,720,1600,120,50,8,2,Dual Sim,Yes,No
+438,OnePlus 17,99990,4.45,"Dual Sim, VoLTE, Vo",Octa Core,Memory Card Not Supported,5G,Yes,Yes,Yes,1.8,12,256,10001,120,6.82,1440,3216,240,200,50,3,Dual Sim,Yes,No
+439,Poco M8 5G,23760,4.5,"Dual Sim, VoLTE","Snapdragon 6 Gen3, Octa Core","Memory Card (Hybrid), upto 1 TB",5G,Yes,No,Yes,1.8,8,256,5520,45,6.77,1080,2392,120,50,20,2,Dual Sim,Yes,No
+440,OPPO Reno 15 Pro 5G,71990,4.0,"Dual Sim, VoLTE","Dimensity 8450, Octa Core",Memory Card Not Supported,5G,Yes,Yes,Yes,3.25,12,512,6500,80,6.78,1272,2772,120,200,50,3,Dual Sim,Yes,No
+441,Xiaomi Redmi 15C 5G,18740,4.4,"Dual Sim, VoLTE","Dimensity 6300, Octa Core","Memory Card Supported, upto 1 TB",5G,Yes,No,No,2.4,8,128,6000,33,6.9,720,1600,120,50,8,2,Dual Sim,Yes,No
+442,Oppo Find X9s 5G,89999,4.65,"Dual Sim, VoLTE, eSIM","Dimensity 9500s, Octa Core",Memory Card Not Supported,5G,Yes,Yes,Yes,3.73,12,512,7025,80,6.59,1216,2640,120,50,32,3,Dual Sim,Yes,Yes
+443,Poco F8 Pro,44990,4.35,"Dual Sim, VoLTE, eSIM","Snapdragon 8 Elite, Octa Core",Android v16,5G,Yes,Yes,Yes,4.32,12,256,6210,100,6.59,1156,2510,120,50,20,3,Dual Sim,Yes,Yes
+444,Samsung Galaxy M18 5G,19990,4.6,"Dual Sim, VoLTE",Octa Core,"Memory Card (Hybrid), upto 2 TB",5G,Yes,Yes,No,1.8,8,128,5500,25,6.74,1080,2340,90,50,16,3,Dual Sim,Yes,No
+445,Honor X7d 5G,14999,4.45,Dual Sim,"Snapdragon 6s Gen3, Octa Core",Android v15,5G,Yes,Yes,No,2.3,6,128,6500,35,6.77,720,1610,120,50,5,2,Dual Sim,No,No
+446,Samsung Galaxy F07,9979,4.5,Dual Sim,"Helio G99, Octa Core",Memory Card Supported,4G,Yes,No,No,2.2,4,64,5000,25,6.7,720,1600,60,50,8,2,Dual Sim,No,No
+447,OPPO K13x 5G,18999,4.45,"Dual Sim, VoLTE","Dimensity 6300, Octa Core","Memory Card (Hybrid), upto 2 TB",5G,Yes,No,No,2.4,8,128,6000,45,6.67,720,1604,120,50,8,2,Dual Sim,Yes,No
+448,Vivo U5x,9990,4.35,"Dual Sim, VoLTE",Octa Core,Android v15,5G,Yes,No,No,1.8,6,128,5000,33,6.65,1080,2408,120,50,8,2,Dual Sim,Yes,No
+449,Oppo F29 Pro 5G,30999,4.75,"Dual Sim, VoLTE","Dimensity 7300, Octa Core",Android v14,5G,Yes,No,No,2.5,8,128,6000,80,6.7,1080,2412,120,50,16,2,Dual Sim,Yes,No
+450,Honor 400,47990,4.65,"Dual Sim, VoLTE","Snapdragon 7 Gen3, Octa Core",Android v15,5G,Yes,Yes,Yes,2.63,12,256,6000,80,6.55,1264,2736,120,200,50,2,Dual Sim,Yes,No
+451,Honor Magic 8 Pro,97990,4.0,"Dual Sim, VoLTE, eSIM","Snapdragon 8 Elite Gen 5, Octa Core",Android v16,5G,Yes,Yes,Yes,4.6,12,512,7100,100,6.71,1256,2808,120,200,50,3,Dual Sim,Yes,Yes
+452,Realme Narzo 70 Turbo 5G,16999,4.45,"Dual Sim, VoLTE","Dimensity 7300 Energy, Octa Core","Memory Card (Hybrid), upto 1 TB",5G,Yes,No,No,2.5,6,128,5000,45,6.67,1080,2400,120,50,16,2,Dual Sim,Yes,No
+453,Sony Xperia 1 VII,140990,4.7,"Dual Sim, VoLTE, eSIM","Snapdragon 8 Elite, Octa Core",Memory Card (Hybrid),5G,Yes,Yes,No,4.32,12,256,5000,30,6.5,1080,2340,120,48,12,3,Dual Sim,Yes,Yes
+454,Poco F6 5G,29990,4.1,"Dual Sim, VoLTE","Snapdragon 8s Gen3, Octa Core",Memory Card Not Supported,5G,Yes,Yes,Yes,3.0,8,256,5000,90,6.67,1220,2712,120,50,20,2,Dual Sim,Yes,No
+455,Samsung Galaxy A35 5G,36999,4.25,"Dual Sim, VoLTE","Exynos 1380, Octa Core","Memory Card (Hybrid), upto 1 TB",5G,Yes,Yes,No,2.4,8,256,5000,25,6.6,1080,2340,120,50,13,3,Dual Sim,Yes,No
+456,Xiaomi 14,64990,4.35,"Dual Sim, VoLTE, Vo, eSIM","Snapdragon 8 Gen3, Octa Core",Memory Card Not Supported,5G,Yes,Yes,Yes,3.3,12,512,4610,90,6.36,1200,2670,120,50,32,3,Dual Sim,Yes,Yes
+457,Samsung Galaxy S24 Ultra,129999,4.3,"Dual Sim, VoLTE, Vo, eSIM","Snapdragon 8 Gen3, Octa Core",Memory Card Not Supported,5G,Yes,Yes,No,3.3,12,512,5000,45,6.8,1440,3120,120,200,12,4,Dual Sim,Yes,Yes
+458,Samsung Galaxy S21 FE 5G,74999,4.7,"Dual Sim, VoLTE","Exynos 2100, Octa Core",Memory Card Not Supported,5G,Yes,Yes,No,2.9,8,128,4500,25,6.4,1080,2340,120,12,32,3,Dual Sim,Yes,No
+459,iQOO Neo 11S,39990,4.7,"Dual Sim, VoLTE","Dimensity 9500, Octa Core",Android v16,5G,Yes,Yes,Yes,4.32,12,256,7500,100,6.78,1260,2800,144,50,16,2,Dual Sim,Yes,No
+460,OPPO Reno 16F,44990,4.6,Dual Sim,Octa Core,Memory Card Supported,5G,Yes,Yes,No,1.8,8,128,7500,80,6.57,1080,2372,144,50,50,3,Dual Sim,No,No
+461,OPPO Find X9s Pro,79990,4.35,"Dual Sim, VoLTE","Dimensity 9500, Octa Core",Memory Card Not Supported,5G,Yes,Yes,Yes,4.21,12,256,7025,80,6.32,1216,2640,144,200,32,3,Dual Sim,Yes,No
+462,HMD Vibe 2 5G,14999,4.5,"Dual Sim, VoLTE","Unisoc T8200, Octa Core","Memory Card (Hybrid), upto 1 TB",5G,Yes,No,No,2.3,4,128,6000,18,6.75,720,1600,120,50,8,2,Dual Sim,Yes,No
+463,Tecno Pova Curve 2 5G,31999,4.2,"Dual Sim, VoLTE","Dimensity 7100, Octa Core",Android v16,5G,Yes,No,Yes,2.4,8,256,8000,45,6.78,1208,2644,144,50,13,2,Dual Sim,Yes,No
+464,Xiaomi Redmi Note 15 Pro Plus,41999,4.5,"Dual Sim, VoLTE, eSIM","Snapdragon 7s Gen4, Octa Core",Memory Card Not Supported,5G,Yes,Yes,Yes,2.7,12,256,6500,100,6.83,1280,2772,120,200,32,2,Dual Sim,Yes,Yes
+465,Oppo Find X9 5G,94999,4.65,"Dual Sim, VoLTE","Dimensity 9500, Octa Core",Android v16,5G,Yes,Yes,Yes,4.21,16,512,7025,80,6.59,1256,2760,120,50,32,3,Dual Sim,Yes,No
+466,Motorola Moto G100,17990,4.7,"Dual Sim, VoLTE","Snapdragon 7s Gen2, Octa Core",Android v15,5G,Yes,Yes,No,2.4,8,256,7000,30,6.72,1080,2400,120,50,32,2,Dual Sim,Yes,No
+467,Vivo V60e,35999,4.4,"Dual Sim, VoLTE","Dimensity 7360 Turbo, Octa Core",Memory Card Not Supported,5G,Yes,Yes,Yes,2.5,12,256,6500,90,6.77,1080,2392,120,200,50,2,Dual Sim,Yes,No
+468,Realme 15T,29299,4.05,"Dual Sim, VoLTE","Dimensity 6400 Max, Octa Core","Memory Card (Hybrid), upto 2 TB",5G,Yes,No,Yes,2.5,8,256,7000,60,6.57,1080,2372,120,50,50,2,Dual Sim,Yes,No
+469,Samsung Galaxy S27 Pro,129990,4.5,"Dual Sim, VoLTE, Vo, eSIM",Deca Core,Android v17,5G,Yes,Yes,No,1.8,12,256,5000,45,6.72,1440,3120,144,50,12,3,Dual Sim,Yes,Yes
+470,Ai+ Nova 5G,12999,4.35,"Dual Sim, VoLTE","Unisoc T8200, Octa Core","Memory Card Supported, upto 1 TB",5G,Yes,No,No,1.8,8,128,5000,18,6.75,720,1600,120,50,5,2,Dual Sim,Yes,No
+471,itel A95 5G,10699,4.35,"Dual Sim, VoLTE","Dimensity 6300, Octa Core",Memory Card Supported,5G,Yes,No,No,2.4,6,128,5000,18,6.67,720,1600,120,50,8,2,Dual Sim,Yes,No
+472,Vivo Y29t 5G,12999,4.25,"Dual Sim, VoLTE",Octa Core,Android v15,5G,Yes,No,No,1.8,6,128,5500,45,6.68,720,1608,120,50,8,2,Dual Sim,Yes,No
+473,Asus ROG Phone 10 Pro,112990,4.0,"Dual Sim, VoLTE","Snapdragon 8 Elite Gen 5, Octa Core",Android v15,5G,Yes,Yes,No,4.6,16,512,6000,80,6.82,1080,2400,60,50,32,3,Dual Sim,Yes,No
+474,Oppo K12s,19990,4.5,"Dual Sim, VoLTE","Snapdragon 6 Gen4, Octa Core",Android v15,5G,Yes,Yes,Yes,2.3,8,128,7000,80,6.67,1080,2400,120,50,16,2,Dual Sim,Yes,No
+475,Realme P3 Ultra,31990,4.15,"Dual Sim, VoLTE","Dimensity 8350 Ultra, Octa Core",Memory Card Not Supported,5G,Yes,No,Yes,3.35,12,256,6000,80,6.83,1272,2800,120,50,16,2,Dual Sim,Yes,No
+476,OPPO Reno 13 5G,36990,4.3,"Dual Sim, VoLTE","Dimensity 8350, Octa Core",Android v15,5G,Yes,Yes,Yes,3.35,8,256,5600,80,6.59,1256,2760,120,50,50,3,Dual Sim,Yes,No
+477,iQOO Z9 Turbo Endurance Edition,22990,4.25,"Dual Sim, VoLTE","Snapdragon 8s Gen3, Octa Core",Android v15,5G,Yes,Yes,Yes,3.0,12,256,6400,80,6.78,1260,2800,120,50,16,2,Dual Sim,Yes,No
+478,Honor Magic 6 Pro,79999,4.55,"Dual Sim, VoLTE","Snapdragon 8 Gen3, Octa Core",Android v14,5G,Yes,Yes,Yes,3.3,12,512,5600,80,6.8,1280,2800,120,180,50,3,Dual Sim,Yes,No
+479,Motorola Moto G75 5G,32990,4.25,"Dual Sim, VoLTE","Snapdragon 6 Gen3, Octa Core",Memory Card (Hybrid),5G,Yes,Yes,No,2.4,8,256,5000,30,6.78,1080,2388,120,50,16,2,Dual Sim,Yes,No
+480,Huawei Mate 80 Pro,75990,4.7,"Dual Sim, VoLTE, Vo","Kirin 9030, Octa Core","Memory Card (Hybrid), upto 256 GB",5G,Yes,Yes,Yes,1.8,12,256,5750,100,6.75,1280,2832,144,50,13,3,Dual Sim,Yes,No
+481,Lava Blaze X 5G,14999,4.05,"Dual Sim, VoLTE","Dimensity 6300, Octa Core",Memory Card Not Supported,5G,Yes,No,No,2.4,4,128,5000,33,6.67,1080,2400,120,64,16,2,Dual Sim,Yes,No
+482,Samsung Galaxy F55 5G,29999,4.2,"Dual Sim, VoLTE","Snapdragon 7 Gen1, Octa Core","Memory Card (Hybrid), upto 1 TB",5G,Yes,Yes,No,2.4,8,256,5000,45,6.7,1080,2400,120,50,50,3,Dual Sim,Yes,No
+483,Infinix GT 20 Pro,24999,4.5,"Dual Sim, VoLTE","Dimensity 8200 Ultimate, Octa Core",Android v14,5G,Yes,Yes,Yes,3.1,8,256,5000,45,6.78,1080,2436,144,108,32,3,Dual Sim,Yes,No
+484,Realme 12 Pro Plus 5G,32990,4.15,"Dual Sim, VoLTE","Snapdragon 7s Gen2, Octa Core",Memory Card Not Supported,5G,Yes,No,No,2.4,12,256,5000,67,6.7,1080,2412,120,64,32,3,Dual Sim,Yes,No
+485,Vivo V25 Pro 5G,29999,4.6,"Dual Sim, VoLTE","Dimensity 1300, Octa Core",Android v12,5G,Yes,No,No,3.0,8,128,4830,66,6.56,1080,2376,120,64,32,3,Dual Sim,Yes,No
+486,OnePlus 9R 5G,23741,4.45,"Dual Sim, VoLTE","Snapdragon 870, Octa Core",Memory Card Not Supported,5G,Yes,Yes,No,3.2,8,128,4500,65,6.55,1080,2400,120,48,16,4,Dual Sim,Yes,No
+487,Oppo Find X10 Ultra,179999,4.7,"Dual Sim, VoLTE, eSIM","Snapdragon 8 Elite Gen 6, Octa Core",Android v16,5G,Yes,Yes,Yes,1.8,12,256,7500,120,6.83,1440,3168,165,200,50,4,Dual Sim,Yes,Yes
+488,Motorola Edge,49990,4.2,"Dual Sim, VoLTE, Vo, eSIM","Dimensity 7450, Octa Core",Android v16,5G,Yes,Yes,No,2.6,8,128,7000,90,6.3,1220,2712,120,50,50,3,Dual Sim,Yes,Yes
+489,Google Pixel 11 Pro XL,139990,4.75,"Dual Sim, VoLTE, Vo, eSIM",Tensor G6,Android v17,5G,Yes,Yes,No,1.8,16,256,5000,45,6.8,1344,2992,144,50,48,3,Dual Sim,Yes,Yes
+490,OPPO K15 Turbo Pro,45999,4.25,"Dual Sim, VoLTE",Octa Core,Memory Card Not Supported,5G,Yes,No,Yes,1.8,8,256,7800,80,6.78,1280,2800,165,200,16,2,Dual Sim,Yes,No
+491,Lava Bold N2,9499,4.55,"Dual Sim, VoLTE","UNISOC 9863a, Octa Core","Memory Card Supported, upto 256 GB",4G,Yes,No,No,1.8,4,64,5000,10,6.75,720,1600,90,13,5,2,Dual Sim,Yes,No
+492,Infinix Note Edge 5G,26999,4.55,"Dual Sim, VoLTE","Dimensity 7100, Octa Core",Android v16,5G,Yes,Yes,Yes,2.4,8,256,6500,45,6.78,1208,2644,120,50,13,2,Dual Sim,Yes,No
+493,Honor Magic 9 Pro,109990,4.05,"Dual Sim, VoLTE, eSIM",Octa Core,Android v17,5G,Yes,Yes,Yes,1.8,12,512,7500,100,6.85,1256,2808,120,200,50,3,Dual Sim,Yes,Yes
+494,Xiaomi Redmi K100,54990,4.45,"Dual Sim, VoLTE","Snapdragon 8 Elite Gen 5, Octa Core",Android v16,5G,Yes,Yes,Yes,4.6,12,256,8500,100,6.59,1156,2510,120,200,32,3,Dual Sim,Yes,No
+495,Realme Narzo 90x,19499,4.4,"Dual Sim, VoLTE","Dimensity 6300, Octa Core","Memory Card (Hybrid), upto 2 TB",5G,Yes,No,No,2.4,8,128,7000,60,6.8,720,1570,144,50,8,2,Dual Sim,Yes,No
+496,iQOO Z11 Turbo Pro,34999,4.35,"Dual Sim, VoLTE",Octa Core,Android v16,5G,Yes,Yes,Yes,1.8,12,256,7500,100,6.78,1260,2800,120,50,50,2,Dual Sim,Yes,No
+497,Motorola Edge 70 Ultra,89990,4.5,"Dual Sim, VoLTE, Vo","Snapdragon 8 Gen 5, Octa Core",Android v15,5G,Yes,Yes,No,1.8,12,512,7000,11200,6.7,1200,2780,120,50,60,4,Dual Sim,Yes,No
+498,OnePlus Ace 6T,34990,4.2,"Dual Sim, VoLTE, Vo","Snapdragon 8 Gen5, Octa Core",Memory Card Not Supported,5G,Yes,Yes,Yes,3.84,12,256,8300,100,6.83,1272,2800,165,50,16,2,Dual Sim,Yes,No
+499,Xiaomi Redmi K90 Pro Max,50990,4.05,"Dual Sim, VoLTE, Vo","Snapdragon 8 Elite Gen 5, Octa Core",Android v16,5G,Yes,Yes,Yes,4.6,12,256,7500,100,6.9,1200,2608,120,50,32,3,Dual Sim,Yes,No
+500,Realme 16x 5G,17999,4.15,"Dual Sim, VoLTE","Dimensity 6400, Octa Core",Memory Card (Hybrid),5G,Yes,No,No,1.8,8,128,7550,60,6.84,1080,2400,144,50,32,2,Dual Sim,Yes,No
+501,Realme 15x 5G,27399,4.45,"Dual Sim, VoLTE","Dimensity 6300, Octa Core",Memory Card (Hybrid),5G,Yes,No,No,2.4,8,256,7000,60,6.81,720,1570,144,50,50,2,Dual Sim,Yes,No
+502,Oppo F31 Pro Plus 5G,34999,4.0,"Dual Sim, VoLTE","Snapdragon 7 Gen3, Octa Core",Android v15,5G,Yes,No,No,2.63,12,256,7000,80,6.8,1280,2800,120,50,32,2,Dual Sim,Yes,No
+503,Vivo T4R 5G,27999,4.25,"Dual Sim, VoLTE, Vo","Dimensity 7400, Octa Core",Memory Card Not Supported,5G,Yes,No,No,2.6,12,256,5700,44,6.77,1080,2392,120,50,32,2,Dual Sim,Yes,No
+504,OPPO Reno 14 5G,44999,4.25,"Dual Sim, VoLTE","Dimensity 8350, Octa Core",Android v15,5G,Yes,No,Yes,3.35,12,256,6000,80,6.59,1256,2760,120,50,50,3,Dual Sim,Yes,No
+505,Realme GT 7 Dream Edition,49999,4.6,"Dual Sim, VoLTE, Vo","Dimensity 9400e, Octa Core",Memory Card Not Supported,5G,Yes,Yes,Yes,3.4,16,512,7000,120,6.78,1264,2780,120,50,32,3,Dual Sim,Yes,No
+506,Infinix Note 50s 5G,21999,4.6,"Dual Sim, VoLTE","Dimensity 7300 Ultimate, Octa Core",Android v15,5G,Yes,No,Yes,2.5,8,128,5500,45,6.78,1080,2436,144,64,13,2,Dual Sim,Yes,No
+507,Oppo F29,22999,4.65,"Dual Sim, VoLTE","Snapdragon 6 Gen1, Octa Core",Android v15,5G,Yes,No,No,2.2,8,128,6500,45,6.7,1080,2412,120,50,16,2,Dual Sim,Yes,No
+508,Realme 14 Pro Lite 5G,21999,4.25,"Dual Sim, VoLTE","Snapdragon 7s Gen 2, Octa Core",Android v14,5G,Yes,No,No,2.4,8,128,5200,45,6.7,1080,2412,120,50,32,3,Dual Sim,Yes,No
+509,Honor Win 2 Pro,59990,4.4,"Dual Sim, VoLTE","Snapdragon 8 Elite Gen 6, Octa Core",Android v16,5G,Yes,Yes,Yes,1.8,12,256,10800,100,6.83,1272,2800,185,50,50,3,Dual Sim,Yes,No
+510,Xiaomi Redmi A4 5G,16094,4.35,"Dual Sim, VoLTE","Snapdragon 4s Gen2, Octa Core","Memory Card Supported, upto 1 TB",5G,Yes,No,No,2.0,4,128,5160,18,6.88,720,1640,120,50,5,2,Dual Sim,Yes,No
+511,Realme GT 7 Pro 5G,50999,4.65,"Dual Sim, VoLTE","Snapdragon 8 Elite, Octa Core",Memory Card Not Supported,5G,Yes,Yes,Yes,4.32,12,256,5800,120,6.78,1264,2780,120,50,16,3,Dual Sim,Yes,No
+512,Samsung Galaxy A16 5G,21399,4.55,"Dual Sim, VoLTE","Dimensity 6300, Octa Core","Memory Card (Hybrid), upto 1.5 TB",5G,Yes,Yes,No,2.4,8,128,5000,25,6.7,1080,2340,90,50,13,3,Dual Sim,Yes,No
+513,Infinix Hot 50 Pro Plus,17990,4.1,Dual Sim,"Helio G100, Octa Core",Memory Card Supported,4G,Yes,Yes,No,2.2,8,128,5000,33,6.78,1080,2436,120,50,13,3,Dual Sim,No,No
+514,Vivo Y36c,10990,4.45,"Dual Sim, VoLTE","Dimensity 6300, Octa Core","Memory Card Supported, upto 1 TB",5G,Yes,No,No,2.4,6,128,5000,15,6.56,720,1612,90,50,5,2,Dual Sim,Yes,No
+515,Vivo V50 Pro 5G,54990,4.2,"Dual Sim, VoLTE","Dimensity 9300, Octa Core",Memory Card Not Supported,5G,Yes,No,No,3.25,8,256,5700,100,6.8,1260,2800,144,50,50,4,Dual Sim,Yes,No
+516,OnePlus Ace 5,26990,4.05,"Dual Sim, VoLTE, Vo","Snapdragon 8 Gen3, Octa Core",Memory Card Not Supported,5G,Yes,Yes,Yes,3.3,12,256,6415,80,6.78,1264,2780,120,50,16,3,Dual Sim,Yes,No
+517,OPPO Reno 12 Pro 5G,39999,4.45,"Dual Sim, VoLTE","Dimensity 7300 Energy, Octa Core",Memory Card (Hybrid),5G,Yes,Yes,Yes,2.5,12,256,5000,80,6.7,1080,2412,120,50,50,3,Dual Sim,Yes,No
+518,Unihertz Jelly Max,17990,4.1,"Dual Sim, VoLTE","Dimensity 7300, Octa Core",Memory Card (Hybrid),5G,Yes,Yes,No,2.5,12,256,4000,66,5.05,720,1520,120,100,32,2,Dual Sim,Yes,No
+519,Realme GT 6,40999,4.15,"Dual Sim, VoLTE, Vo","Snapdragon 8s Gen3, Octa Core",Memory Card Not Supported,5G,Yes,Yes,Yes,3.0,8,256,5500,120,6.78,1264,2780,120,50,32,3,Dual Sim,Yes,No
+520,Vivo X200 Ultra,76990,4.55,"Dual Sim, VoLTE","Snapdragon 8 Elite, Octa Core",Android v15,5G,Yes,Yes,Yes,4.32,12,256,6000,90,6.82,1440,3168,120,200,50,3,Dual Sim,Yes,No
+521,Samsung Galaxy M15 5G,15999,4.15,"Dual Sim, VoLTE","Dimensity 6100 Plus, Octa Core","Memory Card (Hybrid), upto 1 TB",5G,Yes,No,No,2.2,4,128,6000,25,6.45,1080,2340,90,50,13,3,Dual Sim,Yes,No
+522,Vivo V30 Pro 5G,41999,4.55,"Dual Sim, VoLTE","Dimensity 8200, Octa Core",Memory Card Not Supported,5G,Yes,No,No,3.1,8,256,5000,80,6.78,1260,2800,120,50,50,3,Dual Sim,Yes,No
+523,Vivo S19 Pro,37990,4.35,"Dual Sim, VoLTE","Dimensity 9200 Plus, Octa Core",Android v14,5G,Yes,Yes,Yes,3.35,8,256,5500,80,6.78,1260,2800,120,50,50,3,Dual Sim,Yes,No
+524,Nubia Red Magic 10 Pro Plus 5G,69990,4.0,"Dual Sim, VoLTE","Snapdragon 8 Elite, Octa Core",Android v15,5G,Yes,Yes,Yes,4.32,16,512,7050,120,6.85,1216,2688,144,50,16,3,Dual Sim,Yes,No
+525,Realme C53,11999,4.6,"Dual Sim, VoLTE","Tiger T612, Octa Core","Memory Card Supported, upto 2 TB",4G,Yes,No,No,1.82,6,128,5000,18,6.74,1080,2400,90,108,8,2,Dual Sim,Yes,No
+526,Samsung Galaxy A76,42990,4.75,"Dual Sim, VoLTE","Snapdragon 7+ Gen2, Octa Core","Memory Card (Hybrid), upto 1 TB",5G,Yes,Yes,No,2.91,8,128,5000,45,6.78,1080,2412,120,108,32,4,Dual Sim,Yes,No
+527,Samsung Galaxy S23,95999,4.0,"Dual Sim, VoLTE, Vo","Snapdragon 8 Gen 2, Octa Core",Android v13,5G,Yes,Yes,No,3.36,8,256,3900,25,6.1,1080,2340,120,50,12,3,Dual Sim,Yes,No
+528,ZTE Axon 40 Ultra 5G,61990,4.65,"Dual Sim, VoLTE","Snapdragon 8 Gen1, Octa Core",Android v12,5G,Yes,Yes,No,3.0,8,128,5000,65,6.8,1116,2480,120,64,16,3,Dual Sim,Yes,No
+529,OnePlus 10 Pro 5G,39990,4.65,"Dual Sim, VoLTE","Snapdragon 8 Gen1, Octa Core",Android v12,5G,Yes,Yes,No,3.0,8,128,5000,80,6.7,1440,3216,120,50,32,3,Dual Sim,Yes,No
+530,Oppo F33 5G,34129,4.55,"Dual Sim, VoLTE","Dimensity 6360 MAX, Octa Core",Memory Card (Hybrid),5G,Yes,No,Yes,1.8,8,128,7000,80,6.57,1080,2372,120,50,16,2,Dual Sim,Yes,No
+531,OPPO K14 Turbo Pro,45990,4.45,"Dual Sim, VoLTE","Dimensity 9500s, Octa Core",Memory Card Not Supported,5G,Yes,Yes,Yes,3.73,8,256,7760,80,6.8,1280,2800,120,50,16,2,Dual Sim,Yes,No
+532,Samsung Galaxy A37 5G,46990,4.1,"Dual Sim, VoLTE","Exynos 1480, Octa Core",Memory Card Not Supported,5G,Yes,Yes,No,2.7,12,256,5000,45,6.7,1080,2340,120,50,12,3,Dual Sim,Yes,No
+533,OnePlus Nord 6 Naruto Edition,39990,4.3,"Dual Sim, VoLTE","Snapdragon 8s Gen4, Octa Core",Android v16,5G,Yes,Yes,Yes,3.2,8,256,9000,80,6.78,1272,2800,165,50,32,2,Dual Sim,Yes,No
+534,Oppo Find X10,79990,4.25,"Dual Sim, VoLTE","Dimensity 9500 Plus, Octa Core",Android v16,5G,Yes,Yes,Yes,1.8,12,256,8000,80,6.59,1256,2760,165,200,50,3,Dual Sim,Yes,No
+535,Oppo Find X10 Pro 5G,119990,4.35,"Dual Sim, VoLTE","Dimensity 9600, Octa Core",Memory Card Not Supported,5G,Yes,Yes,Yes,1.8,16,512,8500,100,6.82,1272,2772,120,200,50,3,Dual Sim,Yes,No
+536,Realme 16 Pro Plus 5G,51999,4.4,"Dual Sim, VoLTE","Snapdragon 7 Gen4, Octa Core",Android v16,5G,Yes,Yes,Yes,2.8,12,256,7000,80,6.8,1280,2800,144,200,50,3,Dual Sim,Yes,No
+537,OPPO Reno 15 Pro Max,59990,4.65,"Dual Sim, VoLTE, eSIM","Dimensity 8450, Octa Core",Android v16,5G,Yes,Yes,Yes,3.25,12,256,6500,80,6.78,1272,2772,120,200,50,3,Dual Sim,Yes,Yes
+538,Oppo K15 Turbo,29990,4.35,"Dual Sim, VoLTE","Dimensity 8500, Octa Core",Memory Card Not Supported,5G,Yes,No,Yes,1.8,8,128,7400,80,6.59,1280,2800,165,50,16,2,Dual Sim,Yes,No
+539,Meizu Note 16,9990,4.6,Dual Sim,"Unisoc T8200, Octa Core",Flyme AIOS 2,5G,Yes,Yes,No,2.3,8,128,6600,40,6.78,1080,2460,120,50,8,2,Dual Sim,No,No
+540,Lava Bold 5G,15499,4.1,"Dual Sim, VoLTE, Vo","Dimensity 6300, Octa Core",Memory Card (Hybrid),5G,Yes,No,No,2.4,4,128,5000,33,6.67,1080,2400,120,64,16,2,Dual Sim,Yes,No
+541,Vivo Y39 5G,21999,4.15,"Dual Sim, VoLTE","Snapdragon 4 Gen2, Octa Core",Memory Card Not Supported,5G,Yes,No,No,2.2,8,128,6500,44,6.68,720,1608,120,50,8,2,Dual Sim,Yes,No
+542,Samsung Galaxy M16 5G,15999,4.45,"Dual Sim, VoLTE","Dimensity 6300, Octa Core","Memory Card (Hybrid), upto 1.5 TB",5G,Yes,Yes,No,2.4,4,128,5000,25,6.7,1080,2340,90,50,13,3,Dual Sim,Yes,No
+543,iQOO Neo11 Pro,44990,4.0,"Dual Sim, VoLTE","Dimensity 9400 Plus, Octa Core",Android v16,5G,Yes,Yes,Yes,1.8,12,256,6500,150,6.82,1260,2800,144,50,32,3,Dual Sim,Yes,No
+544,Realme 14 Pro Plus,34999,4.65,"Dual Sim, VoLTE","Snapdragon 7s Gen3, Octa Core",Memory Card Not Supported,5G,Yes,No,No,2.5,12,256,6000,80,6.83,1272,2800,120,50,32,3,Dual Sim,Yes,No
+545,Poco F8,37990,4.05,"Dual Sim, VoLTE","Snapdragon 8s Elite, Octa Core",Memory Card Not Supported,5G,Yes,Yes,Yes,1.8,12,256,7700,100,6.78,1220,2712,144,50,32,3,Dual Sim,Yes,No
+546,Oneplus 14R,49990,4.05,"Dual Sim, VoLTE, Vo","Snapdragon 8 Elite, Octa Core",Memory Card Not Supported,5G,Yes,Yes,Yes,4.32,12,256,6700,80,6.78,1264,2780,120,50,32,3,Dual Sim,Yes,No
+547,Vivo Y300 Plus,24999,4.6,"Dual Sim, VoLTE","Snapdragon 695, Octa Core","Memory Card (Hybrid), upto 1 TB",5G,Yes,No,No,2.2,8,128,5000,44,6.78,2400,1080,120,50,32,2,Dual Sim,Yes,No
+548,Vivo V40e 5G,28999,4.35,"Dual Sim, VoLTE","Dimensity 7300, Octa Core",Android v14,5G,Yes,No,No,2.5,8,128,5500,80,6.77,1080,2392,120,50,50,2,Dual Sim,Yes,No
+549,Infinix Zero 50 5G,34990,4.7,"Dual Sim, VoLTE","Dimensity 8300, Octa Core","Memory Card Supported, upto 2 TB",5G,Yes,Yes,No,3.35,12,256,5500,67,6.82,1080,2400,144,50,50,3,Dual Sim,Yes,No
+550,Tecno Pova 6 Neo 5G,13999,4.3,"Dual Sim, VoLTE","Dimensity 6300, Octa Core",Memory Card Supported,5G,Yes,Yes,Yes,2.4,6,128,5000,18,6.67,720,1600,120,108,8,2,Dual Sim,Yes,No
+551,iQOO Z9s Pro 5G,24999,4.0,"Dual Sim, VoLTE","Snapdragon 7 Gen3, Octa Core",Memory Card Not Supported,5G,Yes,No,No,2.63,8,128,5500,80,6.77,1080,2392,120,50,16,2,Dual Sim,Yes,No
+552,Infinix Hot 50i,9999,4.3,"Dual Sim, VoLTE","Helio G81, Octa Core","Memory Card Supported, upto 2 TB",4G,Yes,No,No,2.0,4,128,5000,18,6.7,720,1600,120,48,8,2,Dual Sim,Yes,No
+553,Energizer P28K,22990,4.1,Dual Sim,"Helio G99, Octa Core",Memory Card Supported,4G,Yes,Yes,No,2.2,8,256,28000,33,6.78,1080,2460,60,60,16,3,Dual Sim,No,No
+554,Oppo Find X7 Ultra,69990,4.0,"Dual Sim, VoLTE","Snapdragon 8 Gen3, Octa Core",Android v14,5G,Yes,Yes,Yes,3.3,12,256,5000,100,6.82,1440,3168,120,50,32,4,Dual Sim,Yes,No
+555,Motorola Moto G84 5G,22999,4.15,"Dual Sim, VoLTE","Snapdragon 695, Octa Core",Memory Card (Hybrid),5G,Yes,Yes,No,2.2,12,256,5000,30,6.55,1080,2400,120,50,16,2,Dual Sim,Yes,No
+556,Nokia Magic Max,49990,4.0,"Dual Sim, VoLTE","Snapdragon 8+ Gen1, Octa Core",Android v13,5G,Yes,Yes,No,3.2,16,256,5000,67,6.7,1080,2400,120,108,32,2,Dual Sim,Yes,No
+557,Sony Xperia 1 V,125990,4.15,"Dual Sim, VoLTE","Snapdragon  8 Gen2, Octa Core",Memory Card (Hybrid),5G,Yes,Yes,No,3.2,12,256,5000,30,6.5,1644,3840,120,48,12,3,Dual Sim,Yes,No
+558,Realme C55,13999,4.65,"Dual Sim, VoLTE","Helio G88, Octa Core","Memory Card Supported, upto 1 TB",4G,Yes,No,No,2.0,8,128,5000,33,6.72,1080,2400,90,64,8,2,Dual Sim,Yes,No
+559,Infinix Hot 30i,9499,4.75,"Dual Sim, VoLTE","Helio G37, Octa Core","Memory Card Supported, upto 1 TB",4G,Yes,No,No,2.3,8,128,5000,10,6.6,720,1612,90,50,8,2,Dual Sim,Yes,No
+560,Samsung Galaxy A34 5G,32990,4.0,"Dual Sim, VoLTE","Dimensity 1080, Octa Core","Memory Card (Hybrid), upto 1 TB",5G,Yes,Yes,No,2.6,8,128,5000,25,6.6,1080,2340,120,48,13,3,Dual Sim,Yes,No
+561,iQOO Neo 6 5G,34899,4.3,"Dual Sim, VoLTE","Snapdragon 870, Octa Core",Android v12,5G,Yes,No,Yes,3.2,8,128,4700,80,6.62,1080,2400,120,64,16,3,Dual Sim,Yes,No
+562,Samsung Galaxy S22 5G,85999,4.65,"Dual Sim, VoLTE, Vo","Snapdragon  8 Gen1, Octa Core",Android v12,5G,Yes,Yes,No,3.0,8,128,3700,25,6.1,1080,2340,120,50,10,3,Dual Sim,Yes,No
+563,Motorola Edge 20 Pro 5G,24999,4.4,"Dual Sim, VoLTE","Snapdragon  870 , Octa Core",Android v11,5G,Yes,Yes,No,3.2,8,128,4500,30,6.7,1080,2400,144,108,32,3,Dual Sim,Yes,No
+564,OPPO F19s,15999,4.25,"Dual Sim, VoLTE","Snapdragon 662 , Octa Core","Memory Card Supported, upto 256 GB",4G,Yes,No,No,2.0,6,128,5000,33,6.43,1080,2400,60,48,16,3,Dual Sim,Yes,No
+565,Huawei Nova 16 Ultra,65990,4.0,Dual Sim,Kirin 9010S,HarmonyOS v6.1,5G,Yes,Yes,Yes,1.8,12,256,7000,100,6.84,1320,2856,120,200,50,3,Dual Sim,No,No
+566,Realme 16 5G,39999,4.55,"Dual Sim, VoLTE","Dimensity 6400 Turbo, Octa Core",Memory Card (Hybrid),5G,Yes,No,No,2.5,12,256,7000,60,6.57,1080,2372,120,50,50,2,Dual Sim,Yes,No
+567,Samsung Galaxy F70 Pro 5G,32999,4.15,"Dual Sim, VoLTE","Exynos, Octa Core",Memory Card Not Supported,5G,Yes,No,No,1.8,8,128,6000,45,6.74,1080,2340,120,50,32,2,Dual Sim,Yes,No
+568,Samsung Galaxy S26,99999,4.75,"Dual Sim, VoLTE, Vo, eSIM","Exynos 2600, Deca Core",Android v16,5G,Yes,Yes,No,3.8,12,512,4300,25,6.3,1080,2340,120,50,12,3,Dual Sim,Yes,Yes
+569,OPPO Reno 15 5G,55999,4.65,"Dual Sim, VoLTE","Snapdragon 7 Gen4, Octa Core",Memory Card Not Supported,5G,Yes,No,Yes,2.8,12,512,6500,80,6.59,1256,2760,120,50,50,3,Dual Sim,Yes,No
+570,POCO C85 5G,16990,4.4,"Dual Sim, VoLTE","Dimensity 6300, Octa Core","Memory Card (Hybrid), upto 1 TB",5G,Yes,Yes,No,2.4,8,128,6000,33,6.9,720,1600,120,50,8,2,Dual Sim,Yes,No
+571,Motorola Moto X70 Air,29990,4.55,"Dual Sim, VoLTE, Vo","Snapdragon 7 Gen4, Octa Core","Memory Card (Hybrid), upto 1 TB",5G,Yes,Yes,No,2.8,12,256,4800,68,6.7,1220,2712,120,50,50,2,Dual Sim,Yes,No
+572,Infinix Note 60x,12990,4.45,"Dual Sim, VoLTE","Dimensity 7400, Octa Core",Memory Card (Hybrid),5G,Yes,No,Yes,2.6,6,128,6000,45,6.67,720,1600,120,50,16,2,Dual Sim,Yes,No
+573,Lava Play Ultra 5G,16499,4.45,"Dual Sim, VoLTE, Vo","Dimensity 7300, Octa Core","Memory Card (Hybrid), upto 1 TB",5G,Yes,No,No,2.5,8,128,5000,33,6.67,1080,1920,120,64,13,2,Dual Sim,Yes,No
+574,Xiaomi Redmi Note 15 Pro 4G,19990,4.1,"Dual Sim, VoLTE","Helio G200, Octa Core",Memory Card Supported,4G,Yes,Yes,Yes,2.5,8,256,6500,45,6.77,1080,2392,120,200,32,2,Dual Sim,Yes,No
+575,Samsung Galaxy S26 Edge,119999,4.55,"Dual Sim, VoLTE, Vo",Octa Core,Android v15,5G,Yes,Yes,No,1.8,12,256,4000,25,6.7,1440,3120,120,200,20,2,Dual Sim,Yes,No
+576,Realme Narzo 80 Lite,14999,4.25,"Dual Sim, VoLTE","Dimensity 6300, Octa Core","Memory Card (Hybrid), upto 2 TB",5G,Yes,No,No,2.4,6,128,6000,15,6.67,720,1604,120,32,8,2,Dual Sim,Yes,No
+577,Alcatel V3 Ultra,18999,4.3,"Dual Sim, VoLTE, eSIM","Dimensity 6300, Octa Core","Memory Card Supported, upto 2 TB",5G,Yes,Yes,No,2.4,8,128,5010,33,6.78,1080,2460,120,108,32,3,Dual Sim,Yes,Yes
+578,Motorola Moto S60 Neo,17990,4.0,"Dual Sim, VoLTE","Dimensity 7300, Octa Core",Memory Card Supported,5G,Yes,Yes,No,2.5,8,256,6520,33,6.67,1260,2712,120,50,32,2,Dual Sim,Yes,No
+579,Acer Super ZX,9990,4.3,"Dual Sim, VoLTE","Dimensity 6300, Octa Core",Android v15,5G,Yes,No,No,2.4,4,128,5000,33,6.8,1080,2400,120,64,13,3,Dual Sim,Yes,No
+580,Oppo A5 Pro 5G,20999,4.65,"Dual Sim, VoLTE","Dimensity 6300, Octa Core",Android v15,5G,Yes,No,No,2.4,8,256,5800,45,6.67,720,1604,120,50,8,2,Dual Sim,Yes,No
+581,Vivo S30,31990,4.15,"Dual Sim, VoLTE","Snapdragon 7 Gen4, Octa Core",Android v15,5G,Yes,Yes,Yes,2.8,12,256,6500,90,6.67,1260,2800,120,50,50,3,Dual Sim,Yes,No
+582,Vivo V80 FE,39990,4.05,"Dual Sim, VoLTE",Octa Core,Android v17,5G,Yes,Yes,Yes,1.8,8,128,7200,90,6.83,1260,2800,120,200,50,2,Dual Sim,Yes,No
+583,Vivo X300 Pro Mini,59990,4.35,"Dual Sim, VoLTE, eSIM","Dimensity 9500, Octa Core",Memory Card Not Supported,5G,Yes,Yes,Yes,1.8,12,256,5800,100,6.3,1216,2640,120,50,50,3,Dual Sim,Yes,Yes
+584,Huawei Nova 16,41990,4.2,Dual Sim,"Kirin 9010S, Octa Core",HarmonyOS v6.1,5G,Yes,Yes,Yes,1.8,12,256,7000,100,6.68,1280,2800,120,50,50,2,Dual Sim,No,No
+585,OPPO F27 5G,26999,4.2,"Dual Sim, VoLTE","Dimensity 6300, Octa Core","Memory Card (Hybrid), upto 2 TB",5G,Yes,No,No,2.4,8,128,5000,45,6.67,1080,2412,120,50,32,2,Dual Sim,Yes,No
+586,Oppo A3 5G 2024,17999,4.35,"Dual Sim, VoLTE","Dimensity 6300, Octa Core","Memory Card (Hybrid), upto 2 TB",5G,Yes,No,No,2.4,6,128,5100,45,6.67,720,1604,120,50,5,2,Dual Sim,Yes,No
+587,Vivo V40 5G,36999,4.7,"Dual Sim, VoLTE","Snapdragon 7 Gen3, Octa Core",Memory Card Not Supported,5G,Yes,No,No,2.63,8,256,5500,80,6.78,1260,2800,120,50,50,2,Dual Sim,Yes,No
+588,iQOO Z9x,17890,4.75,"Dual Sim, VoLTE","Snapdragon 6 Gen1, Octa Core","Memory Card (Hybrid), upto 1 TB",5G,Yes,No,No,2.2,4,128,6000,44,6.72,1080,2408,120,50,8,2,Dual Sim,Yes,No
+589,Realme Neo 7,24990,4.45,"Dual Sim, VoLTE, Vo","Dimensity 9300 Plus, Octa Core",Android v15,5G,Yes,Yes,Yes,3.25,12,256,7000,80,6.78,1264,2780,120,50,16,2,Dual Sim,Yes,No
+590,Motorola Edge 50 Pro 5G,31999,4.7,"Dual Sim, VoLTE, Vo","Snapdragon 7 Gen3, Octa Core",Android v14,5G,Yes,Yes,No,2.63,8,256,4500,68,6.7,1220,2712,144,50,50,3,Dual Sim,Yes,No
+591,Xiaomi Redmi Turbo 3,23990,4.3,"Dual Sim, VoLTE","Snapdragon 8s Gen3, Octa Core",Android v14,5G,Yes,Yes,Yes,3.0,12,256,5000,90,6.67,1220,2712,144,50,20,2,Dual Sim,Yes,No
+592,Oppo A60 5G,14990,4.6,"Dual Sim, VoLTE","Dimensity 6300, Octa Core","Memory Card Supported, upto 1 TB",5G,Yes,Yes,No,2.4,6,128,5100,45,6.67,720,1604,120,50,5,2,Dual Sim,Yes,No
+593,Tecno Pova 6 4G,11990,4.4,"Dual Sim, VoLTE","Helio G99 Ultimate, Octa Core",Android v14,4G,Yes,Yes,Yes,2.2,8,256,6000,70,6.78,1080,2460,120,108,32,2,Dual Sim,Yes,No
+594,Xiaomi Redmi A3,7299,4.4,"Dual Sim, VoLTE","Helio G36, Octa Core","Memory Card Supported, upto 1 TB",4G,Yes,No,No,2.2,3,64,5000,10,6.71,720,1650,90,8,5,2,Dual Sim,Yes,No
+595,Infinix Hot 50 Pro,15990,4.35,"Dual Sim, VoLTE","Helio G100, Octa Core","Memory Card Supported, upto 1 TB",4G,Yes,Yes,No,2.2,8,128,5000,33,6.78,1080,2436,120,50,8,3,Dual Sim,Yes,No
+596,OnePlus 12,64999,4.35,"Dual Sim, VoLTE, Vo, eSIM","Snapdragon 8 Gen3, Octa Core",Memory Card Not Supported,5G,Yes,Yes,Yes,3.3,16,512,5400,100,6.82,1440,3168,120,64,32,3,Dual Sim,Yes,Yes
+597,Vivo X100 Ultra,76990,4.3,"Dual Sim, VoLTE","Snapdragon 8 Gen3, Octa Core",Android v14,5G,Yes,Yes,Yes,3.3,12,256,5500,80,6.78,1260,2800,120,200,50,3,Dual Sim,Yes,No
+598,Lava Blaze Pro 5G,12998,4.5,"Dual Sim, VoLTE","Dimensity 6020, Octa Core","Memory Card Supported, upto 1 TB",5G,Yes,No,No,2.2,8,128,5000,33,6.78,1080,2460,120,50,8,2,Dual Sim,Yes,No
+599,Nubia Neo,15990,4.65,"Dual Sim, VoLTE","Unisoc T820, Octa Core",Memory Card (Hybrid),5G,Yes,Yes,No,2.7,8,256,4500,5,6.6,1080,2408,120,50,8,2,Dual Sim,Yes,No
+600,Samsung Galaxy F54,35999,4.05,"Dual Sim, VoLTE","Exynos 1380, Octa Core","Memory Card (Hybrid), upto 1 TB",5G,Yes,Yes,No,2.4,8,256,6000,25,6.7,1080,2408,120,108,32,3,Dual Sim,Yes,No
+601,Apple iPhone Ultra,189990,4.3,"Dual Sim, VoLTE","Bionic, Octa Core",Memory Card Not Supported,5G,Yes,Yes,No,1.8,8,256,5800,50,7.8,1800,3200,144,200,24,3,Dual Sim,Yes,No
+602,Vivo X90 Pro 5G,52990,4.55,"Dual Sim, VoLTE","Dimensity 9200, Octa Core",Memory Card Not Supported,5G,Yes,Yes,Yes,3.05,12,256,4870,120,6.78,1260,2800,120,50,32,3,Dual Sim,Yes,No
+603,Oppo Find X6 Pro,71990,4.45,"Dual Sim, VoLTE","Snapdragon 8 Gen2, Octa Core",Android v13,5G,Yes,Yes,Yes,3.2,12,256,5000,100,6.82,1440,3168,120,50,32,3,Dual Sim,Yes,No
+604,Samsung Galaxy F23 5G,22400,4.5,"Dual Sim, VoLTE","Snapdragon  750G, Octa Core","Memory Card Supported, upto 1 TB",5G,Yes,Yes,No,2.2,6,128,5000,25,6.6,1080,2408,120,50,8,3,Dual Sim,Yes,No
+605,Jio JioPhone 5G,9990,4.3,"Dual Sim, VoLTE","Dimensity 700 5G, Octa Core","Memory Card Supported, upto 512 GB",5G,Yes,No,No,2.2,4,32,5000,18,6.5,720,1600,90,13,5,2,Dual Sim,Yes,No
+606,Xiaomi Redmi Note 17 Pro Plus,49990,4.4,"Dual Sim, VoLTE, eSIM",Octa Core,Memory Card Not Supported,5G,Yes,Yes,Yes,1.8,8,256,7000,120,6.83,1280,2772,144,200,50,2,Dual Sim,Yes,Yes
+607,Xiaomi Redmi Note 17 Pro,39999,4.3,"Dual Sim, VoLTE, eSIM","Dimensity 7500, Octa Core",Android v16,5G,Yes,No,Yes,1.8,8,128,7000,80,6.83,1280,2772,144,200,32,2,Dual Sim,Yes,Yes
+608,Vivo Y600 Turbo,32990,4.45,"Dual Sim, VoLTE","Snapdragon 7s Gen4, Octa Core",Android v16,5G,Yes,Yes,Yes,2.7,8,256,9020,90,6.83,1260,2800,120,50,8,2,Dual Sim,Yes,No
+609,Infinix GT 50 Pro 5G,42990,4.75,"Dual Sim, VoLTE","Dimensity 8400 Ultimate, Octa Core",Android v16,5G,Yes,Yes,Yes,3.25,12,512,6150,45,6.78,1208,2644,144,50,13,2,Dual Sim,Yes,No
